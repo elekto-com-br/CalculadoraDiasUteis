@@ -12,7 +12,6 @@
 20011012;Nossa Senhora Aparecida
 20011102;Finados
 20011115;Proclamação da República
-20011120;Dia da Consciência Negra
 20011224;Véspera de Natal
 20011225;Natal
 20011231;Véspera de Ano Novo
@@ -29,7 +28,6 @@
 20021012;Nossa Senhora Aparecida
 20021102;Finados
 20021115;Proclamação da República
-20021120;Dia da Consciência Negra
 20021224;Véspera de Natal
 20021225;Natal
 20021231;Véspera de Ano Novo
@@ -46,7 +44,6 @@
 20031012;Nossa Senhora Aparecida
 20031102;Finados
 20031115;Proclamação da República
-20031120;Dia da Consciência Negra
 20031224;Véspera de Natal
 20031225;Natal
 20031231;Véspera de Ano Novo
@@ -83,6 +80,7 @@
 20051120;Dia da Consciência Negra
 20051224;Véspera de Natal
 20051225;Natal
+20051230;Sem pregão no fim de ano
 20051231;Véspera de Ano Novo
 20060101;Confraternização Universal
 20060125;Aniversário de São Paulo
@@ -100,6 +98,7 @@
 20061120;Dia da Consciência Negra
 20061224;Véspera de Natal
 20061225;Natal
+20061229;Sem pregão no fim de ano
 20061231;Véspera de Ano Novo
 20070101;Confraternização Universal
 20070125;Aniversário de São Paulo
@@ -272,6 +271,7 @@
 20161120;Dia da Consciência Negra
 20161224;Véspera de Natal
 20161225;Natal
+20161230;Sem pregão no fim de ano
 20161231;Véspera de Ano Novo
 20170101;Confraternização Universal
 20170125;Aniversário de São Paulo
@@ -289,6 +289,7 @@
 20171120;Dia da Consciência Negra
 20171224;Véspera de Natal
 20171225;Natal
+20171229;Sem pregão no fim de ano
 20171231;Véspera de Ano Novo
 20180101;Confraternização Universal
 20180125;Aniversário de São Paulo
@@ -332,12 +333,10 @@
 20200421;Tiradentes
 20200501;Dia do Trabalho
 20200611;Corpus Christi
-20200709;Revolução Constitucionalista
 20200907;Independência
 20201012;Nossa Senhora Aparecida
 20201102;Finados
 20201115;Proclamação da República
-20201120;Dia da Consciência Negra
 20201224;Véspera de Natal
 20201225;Natal
 20201231;Véspera de Ano Novo
@@ -371,6 +370,7 @@
 20221115;Proclamação da República
 20221224;Véspera de Natal
 20221225;Natal
+20221230;Sem pregão no fim de ano
 20221231;Véspera de Ano Novo
 20230101;Confraternização Universal
 20230220;Carnaval
@@ -385,6 +385,7 @@
 20231115;Proclamação da República
 20231224;Véspera de Natal
 20231225;Natal
+20231229;Sem pregão no fim de ano
 20231231;Véspera de Ano Novo
 20240101;Confraternização Universal
 20240212;Carnaval
@@ -460,6 +461,7 @@
 20281120;Dia Nacional de Zumbi e da Consciência Negra
 20281224;Véspera de Natal
 20281225;Natal
+20281229;Sem pregão no fim de ano
 20281231;Véspera de Ano Novo
 20290101;Confraternização Universal
 20290212;Carnaval
@@ -530,6 +532,7 @@
 20331115;Proclamação da República
 20331120;Dia Nacional de Zumbi e da Consciência Negra
 20331224;Véspera de Natal
+20331230;Sem pregão no fim de ano
 20331231;Véspera de Ano Novo
 20340220;Carnaval
 20340221;Carnaval
@@ -544,6 +547,7 @@
 20341120;Dia Nacional de Zumbi e da Consciência Negra
 20341224;Véspera de Natal
 20341225;Natal
+20341229;Sem pregão no fim de ano
 20341231;Véspera de Ano Novo
 20350101;Confraternização Universal
 20350205;Carnaval
@@ -608,6 +612,7 @@
 20391115;Proclamação da República
 20391120;Dia Nacional de Zumbi e da Consciência Negra
 20391224;Véspera de Natal
+20391230;Sem pregão no fim de ano
 20391231;Véspera de Ano Novo
 20400213;Carnaval
 20400214;Carnaval
@@ -670,6 +675,7 @@
 20441115;Proclamação da República
 20441120;Dia Nacional de Zumbi e da Consciência Negra
 20441224;Véspera de Natal
+20441230;Sem pregão no fim de ano
 20441231;Véspera de Ano Novo
 20450220;Carnaval
 20450221;Carnaval
@@ -684,6 +690,7 @@
 20451120;Dia Nacional de Zumbi e da Consciência Negra
 20451224;Véspera de Natal
 20451225;Natal
+20451229;Sem pregão no fim de ano
 20451231;Véspera de Ano Novo
 20460101;Confraternização Universal
 20460205;Carnaval
@@ -748,6 +755,7 @@
 20501115;Proclamação da República
 20501120;Dia Nacional de Zumbi e da Consciência Negra
 20501224;Véspera de Natal
+20501230;Sem pregão no fim de ano
 20501231;Véspera de Ano Novo
 20510213;Carnaval
 20510214;Carnaval
@@ -762,6 +770,7 @@
 20511120;Dia Nacional de Zumbi e da Consciência Negra
 20511224;Véspera de Natal
 20511225;Natal
+20511229;Sem pregão no fim de ano
 20511231;Véspera de Ano Novo
 20520101;Confraternização Universal
 20520304;Carnaval
@@ -825,6 +834,7 @@
 20561120;Dia Nacional de Zumbi e da Consciência Negra
 20561224;Véspera de Natal
 20561225;Natal
+20561229;Sem pregão no fim de ano
 20561231;Véspera de Ano Novo
 20570101;Confraternização Universal
 20570305;Carnaval
@@ -886,6 +896,7 @@
 20611115;Proclamação da República
 20611120;Dia Nacional de Zumbi e da Consciência Negra
 20611224;Véspera de Natal
+20611230;Sem pregão no fim de ano
 20611231;Véspera de Ano Novo
 20620206;Carnaval
 20620207;Carnaval
@@ -900,6 +911,7 @@
 20621120;Dia Nacional de Zumbi e da Consciência Negra
 20621224;Véspera de Natal
 20621225;Natal
+20621229;Sem pregão no fim de ano
 20621231;Véspera de Ano Novo
 20630101;Confraternização Universal
 20630226;Carnaval
@@ -964,6 +976,7 @@
 20671115;Proclamação da República
 20671120;Dia Nacional de Zumbi e da Consciência Negra
 20671224;Véspera de Natal
+20671230;Sem pregão no fim de ano
 20671231;Véspera de Ano Novo
 20680305;Carnaval
 20680306;Carnaval
@@ -1026,6 +1039,7 @@
 20721115;Proclamação da República
 20721120;Dia Nacional de Zumbi e da Consciência Negra
 20721224;Véspera de Natal
+20721230;Sem pregão no fim de ano
 20721231;Véspera de Ano Novo
 20730206;Carnaval
 20730207;Carnaval
@@ -1040,6 +1054,7 @@
 20731120;Dia Nacional de Zumbi e da Consciência Negra
 20731224;Véspera de Natal
 20731225;Natal
+20731229;Sem pregão no fim de ano
 20731231;Véspera de Ano Novo
 20740101;Confraternização Universal
 20740226;Carnaval
@@ -1104,5 +1119,6 @@
 20781115;Proclamação da República
 20781120;Dia Nacional de Zumbi e da Consciência Negra
 20781224;Véspera de Natal
+20781230;Sem pregão no fim de ano
 20781231;Véspera de Ano Novo
 20790101;Confraternização Universal

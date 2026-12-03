@@ -40,7 +40,6 @@ public sealed class CalendarRulesTests
     /// </summary>
     private static readonly Holiday[] B3OneOff =
     [
-        new(new DateTime(2011, 12, 30), "Sem pregão no fim de ano"), // véspera de um 31/12 em sábado
         new(new DateTime(2014, 6, 12), "Abertura da Copa do Mundo") // em São Paulo
     ];
 
@@ -190,22 +189,41 @@ public sealed class CalendarRulesTests
     }
 
     /// <summary>
-    ///     Dias sem negociação na B3: os feriados nacionais, as vésperas de Natal e de Ano Novo e, até 2021, os
-    ///     feriados municipais e estaduais de São Paulo (25/01, 09/07 e 20/11).
+    ///     Dias sem negociação na B3: os feriados nacionais, as vésperas de Natal e de Ano Novo, o último dia útil do ano
+    ///     e, até 2021, os feriados municipais e estaduais de São Paulo (25/01, 09/07 e, desde 2004, 20/11).
     /// </summary>
+    /// <remarks>
+    ///     Os anos passados foram conferidos com os dias em que houve Ibovespa. Em 2020 a bolsa abriu em 09/07 e em 20/11,
+    ///     porque a pandemia antecipou esses feriados (Ofício Circular 072/2020-PRE).
+    /// </remarks>
     private static IEnumerable<Holiday> B3(int year)
     {
         var days = BrazilNational(year).Concat([
             new Holiday(new DateTime(year, 12, 24), "Véspera de Natal"),
             new Holiday(new DateTime(year, 12, 31), "Véspera de Ano Novo")
         ]);
+
+        // 31/12 em fim de semana: a bolsa fecha na sexta-feira anterior
+        var lastDay = new DateTime(year, 12, 31);
+        if (!IsWeekday(lastDay))
+        {
+            days = days.Append(new Holiday(lastDay.AddDays(lastDay.DayOfWeek == DayOfWeek.Saturday ? -1 : -2),
+                "Sem pregão no fim de ano"));
+        }
+
         if (year <= 2021)
         {
-            days = days.Concat([
-                new Holiday(new DateTime(year, 1, 25), "Aniversário de São Paulo"),
-                new Holiday(new DateTime(year, 7, 9), "Revolução Constitucionalista"),
-                new Holiday(new DateTime(year, 11, 20), "Dia da Consciência Negra")
-            ]);
+            days = days.Append(new Holiday(new DateTime(year, 1, 25), "Aniversário de São Paulo"));
+        }
+
+        if (year <= 2021 && year != 2020)
+        {
+            days = days.Append(new Holiday(new DateTime(year, 7, 9), "Revolução Constitucionalista"));
+        }
+
+        if (year is >= 2004 and <= 2021 and not 2020)
+        {
+            days = days.Append(new Holiday(new DateTime(year, 11, 20), "Dia da Consciência Negra"));
         }
 
         return days.Concat(B3OneOff.Where(h => h.Date.Year == year));
