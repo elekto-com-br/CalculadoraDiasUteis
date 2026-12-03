@@ -558,7 +558,8 @@ public sealed class CalendarRulesTests
         new(new DateTime(2022, 11, 9), "Censo Nacional de Población y Viviendas"),
         new(new DateTime(2025, 9, 5), "Clasificación de la Selección Paraguaya al Mundial 2026"),
         new(new DateTime(2025, 12, 26), "Feriado adicional de Navidad"),
-        new(new DateTime(2026, 6, 30), "Victoria de la Selección Paraguaya en el Mundial 2026")
+        new(new DateTime(2026, 6, 30), "Victoria de la Selección Paraguaya en el Mundial 2026"),
+        new(new DateTime(2026, 12, 7), "Víspera del Día de la Virgen de Caacupé") // Decreto 7.285/2026
     ];
 
     /// <summary>

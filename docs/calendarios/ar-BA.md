@@ -2,7 +2,7 @@
 
 Calendário `ar-BA`: os dias em que as entidades financeiras não abrem ao público na Cidade Autônoma de Buenos Aires,
 segundo o Banco Central de la República Argentina (BCRA). O arquivo `src/Elekto.Calendars/Calendars/0050.calendar.ar-BA.txt`
-tem 534 datas de 2000-01-01 a 2027-12-25 (446 delas em dia útil). As descrições estão em espanhol; quando dois feriados
+tem 552 datas de 2000-01-01 a 2028-12-25 (460 delas em dia útil). As descrições estão em espanhol; quando dois feriados
 caem no mesmo dia, as descrições vêm unidas por " y ".
 
 ## O que entra e o que fica de fora
@@ -77,11 +77,11 @@ duvidosas da seção própria.
 | 2023 | C 94199 | sim | lista + séries |
 | 2024 | C 97002 | sim | lista + séries |
 | 2025 | C 99321 + C 100942 | sim | lista + séries |
-| 2026 | C 101352 + C 102390 + A 8487 | até 21/10 | lista + séries; novembro e dezembro só pela lista e pelas normas |
-| 2027 | não publicada | não | **só regra**; faltam os dias turísticos e as decisões de dezembro |
+| 2026 | C 101352 + C 102390 + A 8487 | até 1/12 | lista + séries; dezembro só pela lista e pelas normas |
+| 2027 e 2028 | não publicadas | não | **só regra**; faltam os dias turísticos e as decisões de dezembro |
 
 Em resumo: 2000 a 2025 conferidos data a data em fonte oficial (séries do BCRA em todos; lista anual do BCRA de 2002
-em diante); 2026 conferido na lista do BCRA e nas séries até 21/10; 2027 montado por regra.
+em diante); 2026 conferido na lista do BCRA e nas séries até 1/12; 2027 e 2028 montados por regra. Última revisão: 2/12/2026.
 
 ## Regras de projeção
 
@@ -204,10 +204,12 @@ descrição segue a norma de cada ano: "Feriado con fines turísticos" ou "Día 
 | Data | Motivo da dúvida |
 |---|---|
 | 2020-03-20, 2020-03-25, 2020-03-26, 2020-03-27 e 2020-03-30 | Isolamento obrigatório da covid-19. A Com. "A" 6942 proibiu abrir agências ao público de 20 a 31/3/2020, suspendeu a compensação de cheques e passou para 1/4 os vencimentos de financiamentos desses dias; mas não houve feriado bancário: câmbio, MEP e serviços remotos funcionaram, a Com. "C" 86916 diz que nesses dias as entidades "operarán con el alcance previsto en la Comunicación A 6942" e as séries do BCRA têm dado. Para prazos, são dias úteis com agências fechadas. (23, 24 e 31/3 já são feriados no arquivo; de 1 a 12/4 as agências seguiram fechadas ao público em geral, com atendimento a aposentados desde 3/4, mas a compensação voltou em 1/4, Com. "A" 6949.) |
-| 2026-12-24 e 2026-12-31 | Asueto ainda não anunciado (o BCRA costuma anunciar em meados de dezembro). Houve asueto de dia inteiro em 2019, 2020, 2021, 2024 e 2025, os anos em que as datas caíram em dia útil desde 2019 |
+| 2026-12-24 e 2026-12-31 | Asueto ainda não anunciado em 2/12/2026 (o BCRA costuma anunciar em meados de dezembro). Houve asueto de dia inteiro em 2019, 2020, 2021, 2024 e 2025, os anos em que as datas caíram em dia útil desde 2019 |
 | 2027-12-24 e 2027-12-31 | Idem |
 | 2027-11-19 ou 2027-11-22 | O 20/11/2027 cai num sábado; pelo Decreto 614/2025 a JGM pode passá-lo para a sexta 19/11 ou para a segunda 22/11, ou deixá-lo no sábado. Ainda não decidido; o arquivo traz o 20/11 (sábado) |
-| 2027, dias turísticos | Até três, em segunda ou sexta, ainda não fixados (o prazo legal é 50 dias antes do fim de 2026). Nenhuma data no arquivo |
+| 2027, dias turísticos | Até três, em segunda ou sexta, ainda não fixados em 2/12/2026, embora o prazo legal (50 dias antes do fim de 2026) já tenha passado. Nenhuma data no arquivo |
+| 2028-06-16 ou 2028-06-19 | O 17/6/2028 cai num sábado; vale o mesmo que para o 20/11/2027. O arquivo traz o 17/6 (sábado) |
+| 2028, dias turísticos | Só se conhecem em novembro ou dezembro de 2027. Nenhuma data no arquivo |
 
 ## Datas investigadas e descartadas
 
@@ -295,7 +297,7 @@ Imprensa da época (só onde a norma não bastava):
 * 2022-09-02: https://news.agrofy.com.ar/noticia/201173/no-abren-bancos-feriado-nacional-2-septiembre-tampoco-habra-mercados e https://blogdelcontador.com.ar/no-hay-actividad-bancaria-ni-cambiaria-por-el-feriado-nacional-decretado-para-el-viernes-2-de-septiembre
 * 2022-12-20: https://www.perfil.com/noticias/economia/feriado-nacional-los-bancos-atienden-hasta-el-mediodia-y-manana-para-el-provincia.phtml
 * Día del Bancario (CCT 18/75, art. 50): https://www.infobae.com/economia/2025/11/05/por-que-no-hay-bancos-manana-6-de-noviembre/ e https://labancaria.org/convenio-colectivo-18-75/
-* 2027 ainda sem dias turísticos (setembro de 2026): https://calcularsueldo.com.ar/interes-general/16229/feriados-2027-calendario-oficial-y-fines-de-semana-largos.html
+* 2027 ainda sem dias turísticos nem decisão sobre o 20/11 (2/12/2026): https://www.lanacion.com.ar/feriados/calendario-de-feriados-2027-en-argentina-uno-por-uno-los-dias-definidos-y-los-que-esperan-nid24112026/
 
 Conferência de terceiros: https://github.com/vacanza/holidays/blob/dev/holidays/countries/argentina.py (difere das fontes
 oficiais em alguns pontos: dá o Jueves Santo só desde 2011; não tem o feriado bancário de 29/12/2000, os da crise de 2001

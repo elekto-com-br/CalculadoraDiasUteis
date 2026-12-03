@@ -4,7 +4,7 @@ Levar a Calculadora de Dias Úteis para WinUI: bonita, acessível, moderna e dis
 
 É um projeto de baixa prioridade, tocado aos poucos. Por isso o plano está dividido em fases pequenas, e cada uma termina com algo que compila e funciona; dá para parar em qualquer fase sem deixar o projeto quebrado.
 
-Atualizado em 25/10/2026. Fases 0 a 3 concluídas e a 5 quase pronta, com a interface em inglês e espanhol e os calendários da Argentina, do Paraguai e do Uruguai; faltam a revisão de acessibilidade e a fase 4, a da Store.
+Atualizado em 2/12/2026. Fases 0 a 3 concluídas e a 5 quase pronta, com a interface em inglês e espanhol e os calendários da Argentina, do Paraguai e do Uruguai; faltam a revisão de acessibilidade e a fase 4, a da Store.
 
 ## Onde estamos
 
@@ -162,7 +162,7 @@ Esses calendários dão mais trabalho que os atuais. A Argentina define por decr
 
 **Situação:** a interface em inglês e espanhol ficou pronta em 25/10/2026. Os textos estão em `Strings/en-US` e `Strings/es-ES`, com os mesmos recursos do português; o espanhol é o da Argentina, do Paraguai e do Uruguai (feriado, días hábiles, días corridos). O Windows escolhe o idioma pela lista de idiomas do usuário: num Windows em espanhol da Argentina, o app vem em espanhol com as datas no formato argentino. Os testes de interface conferem os dois idiomas com `-Language`.
 
-Os calendários dos vizinhos entraram em 25/10/2026: `ar-BA`, `py-ASU` e `uy-MVD`, de 2000 a 2027, com o nome traduzido ("Argentina - Banco Central") e as descrições em espanhol. Cada um foi montado a partir das normas e conferido data a data contra as séries diárias do banco central do país (o que só existe em dia útil bancário), e o teste de regras confere o arquivo contra uma regra escrita de novo a partir do documento de fontes. As regras, as exceções ano a ano, as datas duvidosas e as fontes estão em [docs/calendarios](calendarios).
+Os calendários dos vizinhos entraram em 25/10/2026: `ar-BA`, `py-ASU` e `uy-MVD`, hoje de 2000 a 2028, com o nome traduzido ("Argentina - Banco Central") e as descrições em espanhol. Cada um foi montado a partir das normas e conferido data a data contra as séries diárias do banco central do país (o que só existe em dia útil bancário), e o teste de regras confere o arquivo contra uma regra escrita de novo a partir do documento de fontes. As regras, as exceções ano a ano, as datas duvidosas e as fontes estão em [docs/calendarios](calendarios).
 
 Falta a página da Store nos três idiomas, junto com a fase 4; o rascunho dos textos está em [STORE.md](STORE.md).
 
@@ -197,14 +197,23 @@ Exportar para o Excel ainda vale a pena: o público da calculadora (finanças, t
 
 A Elekto revisa os calendários todo ano em 1º de dezembro, com uma segunda passada em 15 de dezembro para o que tiver saído depois. Em cada revisão, os calendários são atualizados com o que já se sabe e projetados para os anos seguintes:
 
-- br-BC e br-SP: conferir o calendário da B3 e se houve lei criando ou mudando feriado nacional;
+- br-BC e br-SP: conferir o calendário da B3 (ofício circular anual, que costuma sair em novembro) e se houve lei criando ou mudando feriado nacional;
 - us-NYC: conferir o calendário de feriados da NYSE, publicado com três anos de antecedência;
 - gb-LND: conferir os feriados bancários da Inglaterra e do País de Gales no gov.uk;
 - ar-BA: conferir a Comunicación "C" do BCRA com os feriados do ano seguinte, os dias turísticos e os traslados decididos pela Jefatura de Gabinete, e, na passada de 15 de dezembro, o asueto bancário de 24 e 31 de dezembro;
 - py-ASU: conferir os decretos de traslado de feriados do Paraguai e os feriados extraordinários;
 - uy-MVD: conferir as leis de feriados avulsos do Uruguai e as comunicações do BCU sobre a Semana de Turismo, o 31 de dezembro e os dias de greve sem operação;
 - conferir o ano que termina nos calendários da Argentina e do Uruguai com `tools/conferir-series.ps1 ar-BA` e `uy-MVD`, que comparam o arquivo com a série diária do banco central e mostram o fechamento que nenhuma regra previu (greve, asueto, feriado extraordinário);
+- estender os calendários da Argentina, do Paraguai e do Uruguai por mais um ano, para que sempre haja dois anos à frente;
 - rodar o teste de regras e publicar versão nova se algo mudou.
+
+**Revisão de 2/12/2026:** o ofício da B3 para 2027 (057/2026-VNC), o calendário da NYSE e o do gov.uk confirmam os arquivos, e nenhuma lei criou feriado nacional no Brasil. Mudou o seguinte:
+
+- br-SP: o arquivo ignorava o fechamento da B3 no último dia útil do ano quando 31/12 cai em fim de semana (30/12/2005, 29/12/2006, 30/12/2016, 29/12/2017, 30/12/2022, 29/12/2023 e, para a frente, 29/12/2028 e outros) e trazia como feriado cinco dias com pregão: 20/11 de 2001, 2002, 2003 e 2020, e 09/07/2020. Conferido com os dias em que houve Ibovespa;
+- py-ASU: feriado de 7/12/2026, véspera de Caacupé (Decreto 7.285/2026);
+- ar-BA, py-ASU e uy-MVD: projetados até 2028. As séries do BCRA e do BCU até 1/12/2026 não mostram diferença.
+
+Ficou para 15/12/2026: o asueto de 24 e 31/12 na Argentina, os dias turísticos argentinos de 2027, os decretos do Paraguai e, para o Brasil, o possível decreto de feriado nos dias de jogo da seleção na Copa Feminina de 2027 (a Lei 15.421/2026, art. 66, permite, mas ainda não há decreto).
 
 ## Decisões em aberto
 

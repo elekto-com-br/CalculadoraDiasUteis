@@ -1,10 +1,10 @@
 # Paraguai, Banco Central: regras do calendário py-ASU
 
-Calendário dos dias em que os bancos não abrem ao público em Assunção, segundo o Banco Central del Paraguay (BCP), de 01/01/2000 a 31/12/2027. O arquivo é `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt`: primeira linha com o nome, depois `yyyyMMdd;Descrição`, em UTF-8 com BOM e fim de linha CRLF, como os calendários da aplicação. As descrições estão em espanhol.
+Calendário dos dias em que os bancos não abrem ao público em Assunção, segundo o Banco Central del Paraguay (BCP), de 01/01/2000 a 29/12/2028. O arquivo é `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt`: primeira linha com o nome, depois `yyyyMMdd;Descrição`, em UTF-8 com BOM e fim de linha CRLF, como os calendários da aplicação. As descrições estão em espanhol.
 
-Números: 363 datas, 288 em dias úteis e 75 em sábado ou domingo. Ficaram de fora 8 datas duvidosas, listadas mais abaixo.
+Números: 378 datas, 301 em dias úteis e 77 em sábado ou domingo. Ficaram de fora 8 datas duvidosas, listadas mais abaixo.
 
-Pesquisado em 25/10/2026. Os sites oficiais (bacn.gov.py, presidencia.gov.py, gacetaoficial.gov.py e bcp.gov.py) estavam fora do ar, bloqueavam acesso automatizado ou recusavam conexão daqui. Por isso as leis foram lidas no Justia Paraguay (transcrição dos textos oficiais), na Gaceta Oficial em PDF e em cópias do Internet Archive; os decretos, em PDFs da Presidência guardados no Internet Archive, em PDFs hospedados pela imprensa, na Agencia IP (agência oficial de notícias do governo) e em jornais que citam o número do decreto.
+Pesquisado em 25/10/2026 e revisto em 2/12/2026. Na pesquisa de outubro, os sites oficiais (bacn.gov.py, presidencia.gov.py, gacetaoficial.gov.py e bcp.gov.py) estavam fora do ar, bloqueavam acesso automatizado ou recusavam conexão daqui. Por isso as leis foram lidas no Justia Paraguay (transcrição dos textos oficiais), na Gaceta Oficial em PDF e em cópias do Internet Archive; os decretos, em PDFs da Presidência guardados no Internet Archive, em PDFs hospedados pela imprensa, na Agencia IP (agência oficial de notícias do governo) e em jornais que citam o número do decreto.
 
 ## O que entra e o que não entra
 
@@ -75,11 +75,11 @@ Datas certas pela lei vigente (Ley 7.544/2025 e Decreto 9.131/1949):
 Datas que dependem de decreto de cada ano:
 
 - 1/3, 12/6, 20/6 e 29/9: ficam na data legal, salvo decreto que os leve à segunda anterior ou seguinte. Não há regra automática; a prática de 2013 a 2026 mostra os dois sentidos e também feriados de fim de semana levados para segunda (1/3/2026, 20/6/2026). Em geral: terça e quarta vão para a segunda anterior, quinta para a seguinte, sexta e fim de semana às vezes ficam e às vezes vão para a segunda seguinte. Projete na data legal e atualize quando sair o decreto do ano.
-- Até três feriados adicionais por ano (art. 4 da Ley 7.544/2025), imprevisíveis: 2025 teve dois e 2026 teve um até agora.
+- Até três feriados adicionais por ano (art. 4 da Ley 7.544/2025), imprevisíveis: 2025 teve dois e 2026 teve dois até 2/12.
 
-Isso vale também para 2027, que está no arquivo só por regra: nenhum decreto de 2027 tinha saído até 25/10/2026. O 1/3/2027 cai numa segunda; o 12/6 (sábado), o 20/6 (domingo) e o 29/9 (quarta) ainda podem ser trasladados. O 29/09/2027 está no arquivo porque é a data da lei hoje; é a data com mais chance de mudar.
+Isso vale também para 2027 e 2028, que estão no arquivo só por regra: nenhum decreto de 2027 tinha saído até 2/12/2026. O 1/3/2027 cai numa segunda; o 12/6 (sábado), o 20/6 (domingo) e o 29/9 (quarta) ainda podem ser trasladados. O 29/09/2027 está no arquivo porque é a data da lei hoje; é a data com mais chance de mudar. Em 2028, o 1/3 (quarta), o 20/6 (terça) e o 29/9 (sexta) também podem ser trasladados; o 12/6 cai numa segunda.
 
-Também em 2026 ainda podem sair até dois feriados adicionais em novembro ou dezembro.
+Também em 2026 ainda pode sair um feriado adicional em dezembro.
 
 ## Exceções ano a ano
 
@@ -109,7 +109,7 @@ Também em 2026 ainda podem sair até dois feriados adicionais em novembro ou de
 | 2024 | Boquerón | dom 29/09 | seg 30/09 | decreto de 11/06/2024 (número não achado) | https://www.ultimahora.com/ejecutivo-traslada-feriado-del-domingo-29-de-setiembre-al-lunes-30 |
 | 2025 | Héroes | sáb 01/03 | seg 03/03 | Decreto 3.047/2024 | https://www.lanacion.com.py/politica/2024/12/18/ejecutivo-establecio-el-traslado-de-dos-feriados-en-el-2025-para-incentivar-el-turismo |
 | 2025 | Paz del Chaco | qui 12/06 | seg 16/06 | Decreto 3.047/2024 | idem; https://www.lanacion.com.py/pais/2025/06/11/paz-del-chaco-recuerdan-que-el-feriado-de-manana-pasa-para-lunes-16-de-junio/ |
-| 2026 | Héroes | dom 01/03 | seg 02/03 | decreto de fevereiro de 2026 (número não confirmado) | https://www.hoy.com.py/nacionales/2026/02/17/los-proximos-feriados-moviles-ademas-del-1-de-marzo |
+| 2026 | Héroes | dom 01/03 | seg 02/03 | Decreto 5.508/2026 (número pela imprensa) | https://www.hoy.com.py/nacionales/2026/02/17/los-proximos-feriados-moviles-ademas-del-1-de-marzo |
 | 2026 | Jura de la Constitución | sáb 20/06 | seg 22/06 | Decreto 6.215 de 09/06/2026 (PDF lido) | https://grupovierci.brightspotcdn.com/39/cd/808fd5cf4b2a91e60a5b066dcbd0/decreto-6215-traslado-feriado-20-al-22-de-junio.pdf |
 | 2026 | Boquerón | ter 29/09 | seg 28/09 | Decreto 6.601/2026 | https://www.hoy.com.py/nacionales/2026/08/21/feriado-del-29-de-septiembre-se-adelanta-al-lunes-28 |
 
@@ -134,6 +134,7 @@ Anos sem traslado: 2000, 2001, 2003 a 2012 e 2020. Casos que poderiam confundir:
 | 05/09/2025 (sex) | Clasificación de la Selección Paraguaya al Mundial 2026 | decreto pelo art. 4 da Ley 7.544/2025 (número 4.522 só em fonte secundária) | https://www.pj.gov.py/notas/28594-feriado-nacional-el-poder-judicial-mantendra-servicios-esenciales-y-remates-fijados ; https://www.lanacion.com.py/politica/2025/09/04/es-oficial-todo-paraguay-celebra-el-feriado-nacional-tras-la-clasificacion-de-la-albirroja/ |
 | 26/12/2025 (sex) | Feriado adicional de Navidad | Decreto 5.040 de 03/12/2025, art. 4 da Ley 7.544 (PDF lido) | https://grupovierci.brightspotcdn.com/23/0b/b887cf2b40b0ad71ec3245a1e6c5/decreto5040.PDF |
 | 30/06/2026 (ter) | Victoria de la Selección Paraguaya en el Mundial 2026 | Decreto 6.280/2026 (vitória sobre a Alemanha) | https://www.pj.gov.py/notas/30118-poder-judicial-se-adhiere-al-feriado-nacional-del-martes-30-de-junio ; https://www.minutouno.com/deportes/que-dice-el-decreto-6280-del-presidente-las-razones-del-feriado-nacional-paraguay-n6294208 |
+| 07/12/2026 (seg) | Víspera del Día de la Virgen de Caacupé | Decreto 7.285 de 27/11/2026, arts. 4 e 8 da Ley 7.544/2025 (PDF lido) | https://decretos.presidencia.gov.py/api/norma/download/6b099691e2c7f5412b3c1214 ; https://www.presidencia.gov.py/noticias/presidente-pedro-alliana-anuncia-reduccion-de-g-600-por-kilo-del-gas-de-petropar-y-declara-feriado-el-7-de-diciembre/ |
 
 Nos feriados extraordinários de 2022 a 2026 não achei comunicado do BCP; o fechamento dos bancos decorre de serem feriados nacionais (para os do art. 4, a lei diz que têm "los mismos efectos que los demás Feriados Nacionales"). O Poder Judicial suspendeu ou trasladou para o dia útil seguinte os prazos que venciam em 09/11/2022, 05/09/2025 (Resolución 1.489/2025) e 30/06/2026.
 
@@ -151,7 +152,7 @@ Nos feriados extraordinários de 2022 a 2026 não achei comunicado do BCP; o fec
 | 2024 | 31/12 | BCP via La Nación: https://www.lanacion.com.py/negocios/2024/12/26/el-31-de-diciembre-es-feriado-bancario-recuerda-el-bcp/ |
 | 2025 | 31/12 | BCP via Última Hora: https://www.ultimahora.com/feriado-bancario-transferencias-por-sipap-seran-normales |
 | 2026 | 31/12 | regra; lista SML 2026 do BCRA já traz "Feriado Bancario, Paraguay" em 31/12/2026: https://www.bcra.gob.ar/sml-feriados-2026/ |
-| 2027 | 31/12 | só pela regra |
+| 2027 e 2028 | 31/12/2027 e 29/12/2028 | só pela regra |
 
 ## Datas duvidosas (fora do arquivo)
 
@@ -177,8 +178,8 @@ Os dias úteis sem cotação nas planilhas do BCP de 17/12/2004 e 23/05/2005 for
 | 2013 e 2014 | Decretos de traslado lidos nos PDFs da Presidência (Internet Archive), confirmados por imprensa e comunicados da Presidência. | Alta |
 | 2015 a 2020 | Cada traslado confirmado pela Agencia IP (oficial), com o número do decreto, e pela imprensa. Os textos dos decretos não foram lidos. Feriado bancário só pela regra, menos 2018. | Alta |
 | 2021 a 2025 | Imprensa que cita o decreto, o PDF do Decreto 5.040/2025, notas do Poder Judicial e as listas SML do BCRA (2022 a 2025). Feriado bancário confirmado em cada ano por comunicado do BCP divulgado pela imprensa. | Alta; média para alta nos sábados e domingos de 2021 sem traslado e no fechamento bancário dos extraordinários, inferido da lei |
-| 2026 | Decreto 6.215 lido em PDF; os outros decretos por imprensa e Poder Judicial; lista SML do BCRA. Podem sair ainda até dois feriados adicionais. | Alta até outubro; provisória para novembro e dezembro |
-| 2027 | Só pela regra da Ley 7.544/2025 e do Decreto 9.131/1949; nenhum decreto do ano. | Provisória nas datas móveis e sujeita a feriados adicionais |
+| 2026 | Decretos 6.215 e 7.285 lidos em PDF; os outros decretos por imprensa e Poder Judicial; lista SML do BCRA (que em 2/12/2026 ainda não trazia o 7/12). Pode sair ainda um feriado adicional. | Alta até novembro; provisória para dezembro |
+| 2027 e 2028 | Só pela regra da Ley 7.544/2025 e do Decreto 9.131/1949; nenhum decreto desses anos. | Provisória nas datas móveis e sujeita a feriados adicionais |
 
 ## Para o teste de regras
 
@@ -186,7 +187,7 @@ A regra de cada ano, no estilo de `CalendarRulesTests`, fica assim:
 
 1. Fixos: 1/1 "Año Nuevo"; Páscoa menos 3 "Jueves Santo"; Páscoa menos 2 "Viernes Santo"; 14/5 (de 2012 em diante) e 15/5 "Día de la Independencia Nacional"; 8/12 "Día de la Virgen de Caacupé"; 25/12 "Navidad".
 2. Móveis na data legal, salvo a tabela de traslados acima (25 traslados, descrição com " (trasladado)"): 1/3 "Día de los Héroes de la Patria"; 1/5 "Día de los Trabajadores"; 12/6 "Día de la Paz del Chaco"; 20/6 "Día de la Jura de la Constitución Nacional" (de 2026 em diante); 15/8 "Día de la Fundación de Asunción"; 29/9 "Día de la Batalla de Boquerón".
-3. Extraordinários: as 9 datas da tabela de extraordinários, com a descrição do arquivo.
+3. Extraordinários: as 10 datas da tabela de extraordinários, com a descrição do arquivo.
 4. Feriado bancário: último dia de segunda a sexta de dezembro que não seja feriado, "Feriado bancario (último día hábil del año)".
 
 Nenhuma data do período tem duas regras ao mesmo tempo.

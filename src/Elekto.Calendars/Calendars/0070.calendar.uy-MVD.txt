@@ -464,3 +464,19 @@
 20271102;Día de los Difuntos
 20271225;Navidad
 20271231;Cierre bancario de fin de año
+20280101;Año Nuevo
+20280106;Día de Reyes
+20280228;Carnaval
+20280229;Carnaval
+20280413;Semana de Turismo
+20280414;Semana de Turismo
+20280417;Desembarco de los 33 Orientales (trasladado)
+20280501;Día de los Trabajadores
+20280522;Batalla de las Piedras (trasladado)
+20280619;Natalicio de Artigas
+20280718;Jura de la Constitución
+20280825;Declaratoria de la Independencia
+20281016;Día de la Raza (trasladado)
+20281102;Día de los Difuntos
+20281225;Navidad
+20281231;Cierre bancario de fin de año

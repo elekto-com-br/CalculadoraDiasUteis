@@ -533,3 +533,21 @@
 20271120;Día de la Soberanía Nacional
 20271208;Día de la Inmaculada Concepción de María
 20271225;Navidad
+20280101;Año Nuevo
+20280228;Carnaval
+20280229;Carnaval
+20280324;Día Nacional de la Memoria por la Verdad y la Justicia
+20280402;Día del Veterano y de los Caídos en la Guerra de Malvinas
+20280413;Jueves Santo
+20280414;Viernes Santo
+20280501;Día del Trabajo
+20280525;Día de la Revolución de Mayo
+20280617;Paso a la Inmortalidad del General Don Martín Miguel de Güemes
+20280620;Paso a la Inmortalidad del General Don Manuel Belgrano
+20280709;Día de la Independencia
+20280821;Paso a la Inmortalidad del General Don José de San Martín
+20281016;Día del Respeto a la Diversidad Cultural
+20281106;Día del Bancario
+20281120;Día de la Soberanía Nacional
+20281208;Día de la Inmaculada Concepción de María
+20281225;Navidad

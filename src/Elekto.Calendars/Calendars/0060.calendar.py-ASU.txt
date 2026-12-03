@@ -345,6 +345,7 @@
 20260630;Victoria de la Selección Paraguaya en el Mundial 2026
 20260815;Día de la Fundación de Asunción
 20260928;Día de la Batalla de Boquerón (trasladado)
+20261207;Víspera del Día de la Virgen de Caacupé
 20261208;Día de la Virgen de Caacupé
 20261225;Navidad
 20261231;Feriado bancario (último día hábil del año)
@@ -362,3 +363,17 @@
 20271208;Día de la Virgen de Caacupé
 20271225;Navidad
 20271231;Feriado bancario (último día hábil del año)
+20280101;Año Nuevo
+20280301;Día de los Héroes de la Patria
+20280413;Jueves Santo
+20280414;Viernes Santo
+20280501;Día de los Trabajadores
+20280514;Día de la Independencia Nacional
+20280515;Día de la Independencia Nacional
+20280612;Día de la Paz del Chaco
+20280620;Día de la Jura de la Constitución Nacional
+20280815;Día de la Fundación de Asunción
+20280929;Día de la Batalla de Boquerón
+20281208;Día de la Virgen de Caacupé
+20281225;Navidad
+20281229;Feriado bancario (último día hábil del año)

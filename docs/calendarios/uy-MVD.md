@@ -1,6 +1,6 @@
 # Uruguai, Banco Central: regras, exceções e fontes do calendário uy-MVD
 
-Arquivo de datas: `src/Elekto.Calendars/Calendars/0070.calendar.uy-MVD.txt`, com 465 datas de 01/01/2000 a 31/12/2027: 366 em dia útil e 99 em fim de semana. UTF-8 com BOM e CRLF, como os calendários do repositório. Descrições em espanhol, no padrão dos calendários do BCU. Ficaram fora 18 datas duvidosas, listadas mais abaixo.
+Arquivo de datas: `src/Elekto.Calendars/Calendars/0070.calendar.uy-MVD.txt`, com 481 datas de 01/01/2000 a 31/12/2028: 380 em dia útil e 101 em fim de semana. UTF-8 com BOM e CRLF, como os calendários do repositório. Descrições em espanhol, no padrão dos calendários do BCU. Ficaram fora 18 datas duvidosas, listadas mais abaixo.
 
 ## O que conta como dia sem expediente bancário
 
@@ -27,8 +27,8 @@ Para repetir a conferência, `tools/conferir-series.ps1 uy-MVD` baixa a mesma s�
 | Período | Como foi montado | Confiança |
 |---|---|---|
 | 2000 a 2008 | Data a data contra a série do BCU, a tabela `diasferiados.js` (2000 a 2003) e os calendários do BCU (2002 a 2008). Leis e decretos para as exceções. | Alta. A dúvida real é a quinta-feira de Turismo, que ficou fora, e duas greves de 2008. |
-| 2009 a 2026 (até 23/10/2026) | Data a data contra a série do BCU; calendários do BCU de 2009 e 2010; comunicações de Turismo (2009/053; 2010 a 2014; notícia do BCU de 2025), de 31/12 (2007 a 2025) e de greves (2015 a 2019). | Alta. Sete lacunas de 2010 a 2012 ficaram como duvidosas. |
-| 24/10/2026 a 31/12/2027 | Por regra (02/11/2026, 25/12/2026, 31/12/2026 e todo 2027). Nem o BCU nem o IMPO publicam calendário futuro. | Alta para os feriados de lei; média-alta para 31/12/2026 e 31/12/2027, que dependem de o BCU repetir a comunicação anual (o faz desde 2003). |
+| 2009 a 2026 (até 1/12/2026) | Data a data contra a série do BCU; calendários do BCU de 2009 e 2010; comunicações de Turismo (2009/053; 2010 a 2014; notícia do BCU de 2025), de 31/12 (2007 a 2025) e de greves (2015 a 2019). | Alta. Sete lacunas de 2010 a 2012 ficaram como duvidosas. |
+| 2/12/2026 a 31/12/2028 | Por regra (25/12/2026, 31/12/2026 e todo 2027 e 2028). Nem o BCU nem o IMPO publicam calendário futuro. | Alta para os feriados de lei; média-alta para 31/12/2026, 31/12/2027 e 31/12/2028, que dependem de o BCU repetir a comunicação anual (o faz desde 2003). |
 | Fins de semana | Por regra (a série não distingue fim de semana). | Alta; não muda nenhuma conta. |
 
 ## Regras por período
