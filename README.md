@@ -52,7 +52,7 @@ Em termos de estilo, mantenha o que existe em código atualmente, que é basicam
 
 ### Novos Calendários e Edições em Calendários
 
-A Elekto monitora ativamente apenas os feriados `br-BC` (Banco Central do Brasil) e `br-SP` (B3 em São Paulo), essenciais aos nossos negócios e sempre que houver alteração relevante nestes iremos fazer um novo release.
+A Elekto revisa em dezembro de cada ano os calendários que distribui (a lista está no [LeiaMe](https://github.com/elekto-com-br/CalculadoraDiasUteis/blob/master/CalculadoraDiasUteis/Calendars/LeiaMe.txt)). Os mais importantes para os nossos negócios são `br-BC` (Banco Central do Brasil) e `br-SP` (B3 em São Paulo): sempre que houver alteração relevante nestes, faremos um novo release.
 
 Mas aceitaremos contribuições de feriados de outras praças, basta mandar mensagem para suporte-csl@elekto.com.br contendo:
 

@@ -92,18 +92,9 @@ namespace Elekto
         {
             // Limites dos calendários
             var calendar = (ICalendar)calendars.SelectedItem;
-
-            var min = calendar.MinDate;
-            if (termStartDate.Value < min) termStartDate.Value = min;
-            if (termEndDate.Value < min) termStartDate.Value = min;
-            if (startDate.Value < min) termStartDate.Value = min;
-            termStartDate.MinDate = termEndDate.MinDate = startDate.MinDate = min;
-
-            var max = calendar.MaxDate;
-            if (termStartDate.Value > max) termStartDate.Value = max;
-            if (termEndDate.Value > max) termStartDate.Value = max;
-            if (startDate.Value > max) termStartDate.Value = max;
-            termStartDate.MaxDate = termEndDate.MaxDate = startDate.MaxDate = max;
+            LimitDates(termStartDate, calendar);
+            LimitDates(termEndDate, calendar);
+            LimitDates(startDate, calendar);
 
             // Ajuste só existe para dias corridos
             if (radioActualDays.Checked)
@@ -114,6 +105,33 @@ namespace Elekto
             {
                 radioAdjustNext.Enabled = radioAdjustNextModified.Enabled = radioAdjustNone.Enabled = false;
             }
+        }
+
+        /// <summary>
+        /// Restringe o seletor ao período do calendário, trazendo a data escolhida para dentro dele se preciso
+        /// </summary>
+        private static void LimitDates(DateTimePicker picker, ICalendar calendar)
+        {
+            // Os limites do calendário anterior saem antes: o seletor recusa um mínimo maior que o máximo corrente
+            picker.MinDate = DateTimePicker.MinimumDateTime;
+            picker.MaxDate = DateTimePicker.MaximumDateTime;
+
+            if (picker.Value < calendar.MinDate) picker.Value = calendar.MinDate;
+            if (picker.Value > calendar.MaxDate) picker.Value = calendar.MaxDate;
+
+            picker.MinDate = calendar.MinDate;
+            picker.MaxDate = calendar.MaxDate;
+        }
+
+        /// <summary>
+        /// Avisa que o cálculo precisa de datas que o calendário escolhido não cobre
+        /// </summary>
+        private void ShowOutOfCalendar()
+        {
+            var calendar = (ICalendar)calendars.SelectedItem;
+            MessageBox.Show($"O cálculo precisa de datas fora do período do calendário '{calendar.Description}', " +
+                            $"que vai de {calendar.MinDate:d} a {calendar.MaxDate:d}.",
+                @"Fora do Período do Calendário", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
 
         private void DisableInputControls()
@@ -292,6 +310,11 @@ namespace Elekto
                 actualDays.Text = days.ToString("N0");
 
             }
+            catch (ArgumentOutOfRangeException)
+            {
+                workDays.Text = actualDays.Text = string.Empty;
+                ShowOutOfCalendar();
+            }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.ToString(), @"Erro não Antecipado", MessageBoxButtons.OK, MessageBoxIcon.Error);
@@ -325,6 +348,11 @@ namespace Elekto
 
                 finalDate.Text = end.ToString("d");
 
+            }
+            catch (ArgumentOutOfRangeException)
+            {
+                finalDate.Text = string.Empty;
+                ShowOutOfCalendar();
             }
             catch (Exception ex)
             {
@@ -396,6 +424,10 @@ namespace Elekto
 
                 CalendarExporter.Export(calendar, saveFormat, file, termStartDate.Value, termEndDate.Value);
 
+            }
+            catch (ArgumentOutOfRangeException)
+            {
+                ShowOutOfCalendar();
             }
             catch (Exception ex)
             {
