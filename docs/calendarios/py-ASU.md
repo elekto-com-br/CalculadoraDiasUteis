@@ -1,8 +1,8 @@
 # Paraguai, Banco Central: regras do calendário py-ASU
 
-Calendário dos dias em que os bancos não abrem ao público em Assunção, segundo o Banco Central del Paraguay (BCP), de 01/01/2000 a 29/12/2028. O arquivo é `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt`: primeira linha com o nome, depois `yyyyMMdd;Descrição`, em UTF-8 com BOM e fim de linha CRLF, como os calendários da aplicação. As descrições estão em espanhol.
+Calendário dos dias em que os bancos não abrem ao público em Assunção, segundo o Banco Central del Paraguay (BCP), de 01/01/2000 a 31/12/2027. O arquivo é `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt`: primeira linha com o nome, depois `yyyyMMdd;Descrição`, em UTF-8 com BOM e fim de linha CRLF, como os calendários da aplicação. As descrições estão em espanhol.
 
-Números: 378 datas, 301 em dias úteis e 77 em sábado ou domingo. Ficaram de fora 8 datas duvidosas, listadas mais abaixo.
+Números: 364 datas, 289 em dias úteis e 75 em sábado ou domingo. Ficaram de fora 8 datas duvidosas, listadas mais abaixo.
 
 Pesquisado em 25/10/2026 e revisto em 2/12/2026. Na pesquisa de outubro, os sites oficiais (bacn.gov.py, presidencia.gov.py, gacetaoficial.gov.py e bcp.gov.py) estavam fora do ar, bloqueavam acesso automatizado ou recusavam conexão daqui. Por isso as leis foram lidas no Justia Paraguay (transcrição dos textos oficiais), na Gaceta Oficial em PDF e em cópias do Internet Archive; os decretos, em PDFs da Presidência guardados no Internet Archive, em PDFs hospedados pela imprensa, na Agencia IP (agência oficial de notícias do governo) e em jornais que citam o número do decreto.
 
@@ -22,6 +22,8 @@ Não entram:
 - Meio expediente bancário. Em 24/12 os bancos abrem (em alguns anos até o meio-dia: 24 e 30/12/2008 por anúncio da Asociación de Bancos del Paraguay; 24 e 28/12/2018 no BBVA). A série diária do BCP de 2000 a 2007 tem cotação em todo 24/12 que caiu em dia útil.
 - Feriado bancário próprio além do de fim de ano. Não há "Día del Bancario" no Paraguai (a data de 6 de novembro é argentina).
 - Feriados municipais. O de Assunção (15 de agosto, fundação da cidade) já é nacional.
+
+As descrições deste documento são as completas. As do arquivo vêm da base da Elekto e podem estar abreviadas (até 40 caracteres).
 
 Regras de descrição: o feriado trasladado leva " (trasladado)" no fim; o 14 e o 15 de maio levam ambos "Día de la Independencia Nacional", como no art. 1 da Ley 7.544/2025; o 15 de agosto leva sempre "Día de la Fundación de Asunción", inclusive nos anos de posse presidencial (2003, 2008, 2013, 2018, 2023).
 
@@ -77,7 +79,7 @@ Datas que dependem de decreto de cada ano:
 - 1/3, 12/6, 20/6 e 29/9: ficam na data legal, salvo decreto que os leve à segunda anterior ou seguinte. Não há regra automática; a prática de 2013 a 2026 mostra os dois sentidos e também feriados de fim de semana levados para segunda (1/3/2026, 20/6/2026). Em geral: terça e quarta vão para a segunda anterior, quinta para a seguinte, sexta e fim de semana às vezes ficam e às vezes vão para a segunda seguinte. Projete na data legal e atualize quando sair o decreto do ano.
 - Até três feriados adicionais por ano (art. 4 da Ley 7.544/2025), imprevisíveis: 2025 teve dois e 2026 teve dois até 2/12.
 
-Isso vale também para 2027 e 2028, que estão no arquivo só por regra: nenhum decreto de 2027 tinha saído até 2/12/2026. O 1/3/2027 cai numa segunda; o 12/6 (sábado), o 20/6 (domingo) e o 29/9 (quarta) ainda podem ser trasladados. O 29/09/2027 está no arquivo porque é a data da lei hoje; é a data com mais chance de mudar. Em 2028, o 1/3 (quarta), o 20/6 (terça) e o 29/9 (sexta) também podem ser trasladados; o 12/6 cai numa segunda.
+Isso vale também para 2027, que está no arquivo só por regra: nenhum decreto de 2027 tinha saído até 2/12/2026. O 1/3/2027 cai numa segunda; o 12/6 (sábado), o 20/6 (domingo) e o 29/9 (quarta) ainda podem ser trasladados. O 29/09/2027 está no arquivo porque é a data da lei hoje; é a data com mais chance de mudar.
 
 Também em 2026 ainda pode sair um feriado adicional em dezembro.
 
@@ -152,7 +154,7 @@ Nos feriados extraordinários de 2022 a 2026 não achei comunicado do BCP; o fec
 | 2024 | 31/12 | BCP via La Nación: https://www.lanacion.com.py/negocios/2024/12/26/el-31-de-diciembre-es-feriado-bancario-recuerda-el-bcp/ |
 | 2025 | 31/12 | BCP via Última Hora: https://www.ultimahora.com/feriado-bancario-transferencias-por-sipap-seran-normales |
 | 2026 | 31/12 | regra; lista SML 2026 do BCRA já traz "Feriado Bancario, Paraguay" em 31/12/2026: https://www.bcra.gob.ar/sml-feriados-2026/ |
-| 2027 e 2028 | 31/12/2027 e 29/12/2028 | só pela regra |
+| 2027 | 31/12/2027 | só pela regra |
 
 ## Datas duvidosas (fora do arquivo)
 
@@ -179,7 +181,7 @@ Os dias úteis sem cotação nas planilhas do BCP de 17/12/2004 e 23/05/2005 for
 | 2015 a 2020 | Cada traslado confirmado pela Agencia IP (oficial), com o número do decreto, e pela imprensa. Os textos dos decretos não foram lidos. Feriado bancário só pela regra, menos 2018. | Alta |
 | 2021 a 2025 | Imprensa que cita o decreto, o PDF do Decreto 5.040/2025, notas do Poder Judicial e as listas SML do BCRA (2022 a 2025). Feriado bancário confirmado em cada ano por comunicado do BCP divulgado pela imprensa. | Alta; média para alta nos sábados e domingos de 2021 sem traslado e no fechamento bancário dos extraordinários, inferido da lei |
 | 2026 | Decretos 6.215 e 7.285 lidos em PDF; os outros decretos por imprensa e Poder Judicial; lista SML do BCRA (que em 2/12/2026 ainda não trazia o 7/12). Pode sair ainda um feriado adicional. | Alta até novembro; provisória para dezembro |
-| 2027 e 2028 | Só pela regra da Ley 7.544/2025 e do Decreto 9.131/1949; nenhum decreto desses anos. | Provisória nas datas móveis e sujeita a feriados adicionais |
+| 2027 | Só pela regra da Ley 7.544/2025 e do Decreto 9.131/1949; nenhum decreto do ano. | Provisória nas datas móveis e sujeita a feriados adicionais |
 
 ## Para o teste de regras
 
@@ -192,7 +194,7 @@ A regra de cada ano, no estilo de `CalendarRulesTests`, fica assim:
 
 Nenhuma data do período tem duas regras ao mesmo tempo.
 
-O teste `CalendarioSegueAsRegrasDaPraca`, em `tests/Elekto.Calendars.Tests/CalendarRulesTests.cs`, aplica exatamente essas regras e tabelas e confere o arquivo `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt` contra elas, data a data e descrição a descrição.
+O teste `CalendarioSegueAsRegrasDaPraca`, em `tests/Elekto.Calendars.Tests/CalendarRulesTests.cs`, aplica exatamente essas regras e tabelas e confere o arquivo `src/Elekto.Calendars/Calendars/0060.calendar.py-ASU.txt` contra elas, data a data.
 
 ## Fontes
 

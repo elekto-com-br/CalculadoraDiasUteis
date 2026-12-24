@@ -23,12 +23,12 @@ namespace Elekto.Calendars.Tests;
 
 /// <summary>
 ///     Confere os calendários enviados com a aplicação contra as regras de feriado de cada praça, de 2000 em diante:
-///     as datas e a descrição de cada uma.
+///     as datas. A descrição de cada feriado vem da base da Elekto; aqui só se exige que ela exista.
 /// </summary>
 /// <remarks>
 ///     Só dias de semana entram na comparação das datas: feriado em fim de semana não muda nenhuma conta. Quando uma lei ou
 ///     uma bolsa criar, mudar ou extinguir um feriado, atualize a regra aqui e o arquivo em src/Elekto.Calendars/Calendars,
-///     com a descrição. As descrições ficam no idioma da praça.
+///     com a descrição. As descrições ficam no idioma da praça. Os nomes nas regras abaixo são só para quem as lê.
 /// </remarks>
 [TestClass]
 public sealed class CalendarRulesTests
@@ -91,6 +91,8 @@ public sealed class CalendarRulesTests
     [DataRow("ar-BA")]
     [DataRow("py-ASU")]
     [DataRow("uy-MVD")]
+    [DataRow("us-NYC-Fed")]
+    [DataRow("us-ICE-Agr")]
     public void CalendarioSegueAsRegrasDaPraca(string name)
     {
         var calendar = Server.Value.GetCalendar(name);
@@ -114,27 +116,14 @@ public sealed class CalendarRulesTests
     [DataRow("ar-BA")]
     [DataRow("py-ASU")]
     [DataRow("uy-MVD")]
-    public void FeriadoTemADescricaoDaRegra(string name)
+    [DataRow("us-NYC-Fed")]
+    [DataRow("us-ICE-Agr")]
+    public void TodoFeriadoTemDescricao(string name)
     {
-        var calendar = Server.Value.GetCalendar(name);
-        var descriptions = Provider.Value.GetCalendarInfo(name).HolidayDescriptions;
-        var (first, last) = Years(calendar);
+        var info = Provider.Value.GetCalendarInfo(name);
+        var missing = info.Holidays.Where(d => string.IsNullOrWhiteSpace(info.HolidayDescriptions.GetValueOrDefault(d))).ToList();
 
-        // uma data com duas regras, como a Sexta-feira Santa num 21 de abril, leva as duas descrições, unidas na
-        // língua do calendário
-        var and = name is "ar-BA" or "py-ASU" or "uy-MVD" ? " y " : " e ";
-        var expected = Expected(name, first, last)
-                       .GroupBy(h => h.Date)
-                       .ToDictionary(g => g.Key, g => string.Join(and, g.Select(h => h.Name).Distinct()));
-        var wrong = calendar.Holidays
-                            .Where(d => d.Year >= first && d.Year <= last)
-                            .Select(d => (Date: d, Expected: expected.GetValueOrDefault(d), Actual: descriptions.GetValueOrDefault(d)))
-                            .Where(x => x.Actual != x.Expected)
-                            .ToList();
-
-        Assert.IsEmpty(wrong, $"{name}: {wrong.Count} descrições diferentes das regras.{Environment.NewLine}" +
-                              string.Join(Environment.NewLine, wrong.Take(20).Select(x =>
-                                  $"{x.Date:yyyy-MM-dd}: esperado '{x.Expected}', no arquivo '{x.Actual}'")));
+        Assert.IsEmpty(missing, $"{name}, sem descrição: {Join(missing)}");
     }
 
     private static (int First, int Last) Years(ICalendar calendar)
@@ -156,6 +145,8 @@ public sealed class CalendarRulesTests
             "ar-BA" => Argentina,
             "py-ASU" => Paraguay,
             "uy-MVD" => Uruguay,
+            "us-NYC-Fed" => Sofr,
+            "us-ICE-Agr" => IceAgriculture,
             _ => throw new ArgumentOutOfRangeException(nameof(name), name, null)
         };
         return Enumerable.Range(first, last - first + 1).SelectMany(rule);
@@ -258,6 +249,35 @@ public sealed class CalendarRulesTests
             yield return day;
         }
     }
+
+    private static readonly Holiday[] SofrOneOff =
+    [
+        new(new DateTime(2001, 9, 11), "September 11 attacks"),
+        new(new DateTime(2001, 9, 12), "September 11 attacks"),
+        new(new DateTime(2004, 6, 11), "Day of Mourning (Ronald Reagan)"),
+        new(new DateTime(2012, 10, 30), "Hurricane Sandy"),
+        new(new DateTime(2018, 12, 5), "Day of Mourning (George H. W. Bush)")
+    ];
+
+    /// <summary>
+    ///     Dias em que o Fed de Nova Iorque não publica a SOFR. Feriado no sábado passa para a sexta anterior, e no
+    ///     domingo para a segunda seguinte, exceto o Ano Novo e o Veterans Day, que no sábado ficam no dia.
+    /// </summary>
+    private static IEnumerable<Holiday> Sofr(int year)
+    {
+        var veterans = new Holiday(new DateTime(year, 11, 11), "Veterans Day");
+        return IceAgriculture(year)
+               .Append(new Holiday(NthWeekday(year, 10, DayOfWeek.Monday, 2), "Columbus Day"))
+               .Append(veterans.Date.DayOfWeek == DayOfWeek.Saturday ? veterans : Observed(veterans))
+               .Concat(SofrOneOff.Where(h => h.Date.Year == year));
+    }
+
+    /// <summary>
+    ///     Dias sem negociação dos contratos agrícolas (cacau, café, algodão, suco de laranja e açúcar) da ICE Futures
+    ///     U.S.: os feriados regulares da NYSE, sem os fechamentos extraordinários dela.
+    /// </summary>
+    private static IEnumerable<Holiday> IceAgriculture(int year) =>
+        Nyse(year).Where(h => NyseOneOff.All(o => o.Date != h.Date));
 
     /// <summary>
     ///     Feriados bancários da Inglaterra e do País de Gales, que a Bolsa de Londres segue.

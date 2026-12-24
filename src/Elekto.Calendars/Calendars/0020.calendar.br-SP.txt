@@ -1,14 +1,14 @@
-﻿Brasil - B3 (São Paulo)
+﻿Brasil - B3 (pregão)
 20010101;Confraternização Universal
-20010125;Aniversário de São Paulo
+20010125;Aniversário da Cidade de São Paulo
 20010226;Carnaval
 20010227;Carnaval
 20010413;Sexta-feira Santa
 20010421;Tiradentes
 20010501;Dia do Trabalho
 20010614;Corpus Christi
-20010709;Revolução Constitucionalista
-20010907;Independência
+20010709;Revolução Constitucionalista de 1932
+20010907;Independência do Brasil
 20011012;Nossa Senhora Aparecida
 20011102;Finados
 20011115;Proclamação da República
@@ -16,15 +16,15 @@
 20011225;Natal
 20011231;Véspera de Ano Novo
 20020101;Confraternização Universal
-20020125;Aniversário de São Paulo
+20020125;Aniversário da Cidade de São Paulo
 20020211;Carnaval
 20020212;Carnaval
 20020329;Sexta-feira Santa
 20020421;Tiradentes
 20020501;Dia do Trabalho
 20020530;Corpus Christi
-20020709;Revolução Constitucionalista
-20020907;Independência
+20020709;Revolução Constitucionalista de 1932
+20020907;Independência do Brasil
 20021012;Nossa Senhora Aparecida
 20021102;Finados
 20021115;Proclamação da República
@@ -32,15 +32,15 @@
 20021225;Natal
 20021231;Véspera de Ano Novo
 20030101;Confraternização Universal
-20030125;Aniversário de São Paulo
+20030125;Aniversário da Cidade de São Paulo
 20030303;Carnaval
 20030304;Carnaval
 20030418;Sexta-feira Santa
 20030421;Tiradentes
 20030501;Dia do Trabalho
 20030619;Corpus Christi
-20030709;Revolução Constitucionalista
-20030907;Independência
+20030709;Revolução Constitucionalista de 1932
+20030907;Independência do Brasil
 20031012;Nossa Senhora Aparecida
 20031102;Finados
 20031115;Proclamação da República
@@ -48,15 +48,15 @@
 20031225;Natal
 20031231;Véspera de Ano Novo
 20040101;Confraternização Universal
-20040125;Aniversário de São Paulo
+20040125;Aniversário da Cidade de São Paulo
 20040223;Carnaval
 20040224;Carnaval
 20040409;Sexta-feira Santa
 20040421;Tiradentes
 20040501;Dia do Trabalho
 20040610;Corpus Christi
-20040709;Revolução Constitucionalista
-20040907;Independência
+20040709;Revolução Constitucionalista de 1932
+20040907;Independência do Brasil
 20041012;Nossa Senhora Aparecida
 20041102;Finados
 20041115;Proclamação da República
@@ -65,51 +65,51 @@
 20041225;Natal
 20041231;Véspera de Ano Novo
 20050101;Confraternização Universal
-20050125;Aniversário de São Paulo
+20050125;Aniversário da Cidade de São Paulo
 20050207;Carnaval
 20050208;Carnaval
 20050325;Sexta-feira Santa
 20050421;Tiradentes
 20050501;Dia do Trabalho
 20050526;Corpus Christi
-20050709;Revolução Constitucionalista
-20050907;Independência
+20050709;Revolução Constitucionalista de 1932
+20050907;Independência do Brasil
 20051012;Nossa Senhora Aparecida
 20051102;Finados
 20051115;Proclamação da República
 20051120;Dia da Consciência Negra
 20051224;Véspera de Natal
 20051225;Natal
-20051230;Sem pregão no fim de ano
+20051230;Último dia útil do ano (sem pregão)
 20051231;Véspera de Ano Novo
 20060101;Confraternização Universal
-20060125;Aniversário de São Paulo
+20060125;Aniversário da Cidade de São Paulo
 20060227;Carnaval
 20060228;Carnaval
 20060414;Sexta-feira Santa
 20060421;Tiradentes
 20060501;Dia do Trabalho
 20060615;Corpus Christi
-20060709;Revolução Constitucionalista
-20060907;Independência
+20060709;Revolução Constitucionalista de 1932
+20060907;Independência do Brasil
 20061012;Nossa Senhora Aparecida
 20061102;Finados
 20061115;Proclamação da República
 20061120;Dia da Consciência Negra
 20061224;Véspera de Natal
 20061225;Natal
-20061229;Sem pregão no fim de ano
+20061229;Último dia útil do ano (sem pregão)
 20061231;Véspera de Ano Novo
 20070101;Confraternização Universal
-20070125;Aniversário de São Paulo
+20070125;Aniversário da Cidade de São Paulo
 20070219;Carnaval
 20070220;Carnaval
 20070406;Sexta-feira Santa
 20070421;Tiradentes
 20070501;Dia do Trabalho
 20070607;Corpus Christi
-20070709;Revolução Constitucionalista
-20070907;Independência
+20070709;Revolução Constitucionalista de 1932
+20070907;Independência do Brasil
 20071012;Nossa Senhora Aparecida
 20071102;Finados
 20071115;Proclamação da República
@@ -118,15 +118,15 @@
 20071225;Natal
 20071231;Véspera de Ano Novo
 20080101;Confraternização Universal
-20080125;Aniversário de São Paulo
+20080125;Aniversário da Cidade de São Paulo
 20080204;Carnaval
 20080205;Carnaval
 20080321;Sexta-feira Santa
 20080421;Tiradentes
 20080501;Dia do Trabalho
 20080522;Corpus Christi
-20080709;Revolução Constitucionalista
-20080907;Independência
+20080709;Revolução Constitucionalista de 1932
+20080907;Independência do Brasil
 20081012;Nossa Senhora Aparecida
 20081102;Finados
 20081115;Proclamação da República
@@ -135,15 +135,15 @@
 20081225;Natal
 20081231;Véspera de Ano Novo
 20090101;Confraternização Universal
-20090125;Aniversário de São Paulo
+20090125;Aniversário da Cidade de São Paulo
 20090223;Carnaval
 20090224;Carnaval
 20090410;Sexta-feira Santa
 20090421;Tiradentes
 20090501;Dia do Trabalho
 20090611;Corpus Christi
-20090709;Revolução Constitucionalista
-20090907;Independência
+20090709;Revolução Constitucionalista de 1932
+20090907;Independência do Brasil
 20091012;Nossa Senhora Aparecida
 20091102;Finados
 20091115;Proclamação da República
@@ -152,15 +152,15 @@
 20091225;Natal
 20091231;Véspera de Ano Novo
 20100101;Confraternização Universal
-20100125;Aniversário de São Paulo
+20100125;Aniversário da Cidade de São Paulo
 20100215;Carnaval
 20100216;Carnaval
 20100402;Sexta-feira Santa
 20100421;Tiradentes
 20100501;Dia do Trabalho
 20100603;Corpus Christi
-20100709;Revolução Constitucionalista
-20100907;Independência
+20100709;Revolução Constitucionalista de 1932
+20100907;Independência do Brasil
 20101012;Nossa Senhora Aparecida
 20101102;Finados
 20101115;Proclamação da República
@@ -169,33 +169,33 @@
 20101225;Natal
 20101231;Véspera de Ano Novo
 20110101;Confraternização Universal
-20110125;Aniversário de São Paulo
+20110125;Aniversário da Cidade de São Paulo
 20110307;Carnaval
 20110308;Carnaval
 20110421;Tiradentes
 20110422;Sexta-feira Santa
 20110501;Dia do Trabalho
 20110623;Corpus Christi
-20110709;Revolução Constitucionalista
-20110907;Independência
+20110709;Revolução Constitucionalista de 1932
+20110907;Independência do Brasil
 20111012;Nossa Senhora Aparecida
 20111102;Finados
 20111115;Proclamação da República
 20111120;Dia da Consciência Negra
 20111224;Véspera de Natal
 20111225;Natal
-20111230;Sem pregão no fim de ano
+20111230;Último dia útil do ano (sem pregão)
 20111231;Véspera de Ano Novo
 20120101;Confraternização Universal
-20120125;Aniversário de São Paulo
+20120125;Aniversário da Cidade de São Paulo
 20120220;Carnaval
 20120221;Carnaval
 20120406;Sexta-feira Santa
 20120421;Tiradentes
 20120501;Dia do Trabalho
 20120607;Corpus Christi
-20120709;Revolução Constitucionalista
-20120907;Independência
+20120709;Revolução Constitucionalista de 1932
+20120907;Independência do Brasil
 20121012;Nossa Senhora Aparecida
 20121102;Finados
 20121115;Proclamação da República
@@ -204,15 +204,15 @@
 20121225;Natal
 20121231;Véspera de Ano Novo
 20130101;Confraternização Universal
-20130125;Aniversário de São Paulo
+20130125;Aniversário da Cidade de São Paulo
 20130211;Carnaval
 20130212;Carnaval
 20130329;Sexta-feira Santa
 20130421;Tiradentes
 20130501;Dia do Trabalho
 20130530;Corpus Christi
-20130709;Revolução Constitucionalista
-20130907;Independência
+20130709;Revolução Constitucionalista de 1932
+20130907;Independência do Brasil
 20131012;Nossa Senhora Aparecida
 20131102;Finados
 20131115;Proclamação da República
@@ -221,16 +221,16 @@
 20131225;Natal
 20131231;Véspera de Ano Novo
 20140101;Confraternização Universal
-20140125;Aniversário de São Paulo
+20140125;Aniversário da Cidade de São Paulo
 20140303;Carnaval
 20140304;Carnaval
 20140418;Sexta-feira Santa
 20140421;Tiradentes
 20140501;Dia do Trabalho
-20140612;Abertura da Copa do Mundo
+20140612;Jogo do Brasil em São Paulo
 20140619;Corpus Christi
-20140709;Revolução Constitucionalista
-20140907;Independência
+20140709;Revolução Constitucionalista de 1932
+20140907;Independência do Brasil
 20141012;Nossa Senhora Aparecida
 20141102;Finados
 20141115;Proclamação da República
@@ -239,15 +239,15 @@
 20141225;Natal
 20141231;Véspera de Ano Novo
 20150101;Confraternização Universal
-20150125;Aniversário de São Paulo
+20150125;Aniversário da Cidade de São Paulo
 20150216;Carnaval
 20150217;Carnaval
 20150403;Sexta-feira Santa
 20150421;Tiradentes
 20150501;Dia do Trabalho
 20150604;Corpus Christi
-20150709;Revolução Constitucionalista
-20150907;Independência
+20150709;Revolução Constitucionalista de 1932
+20150907;Independência do Brasil
 20151012;Nossa Senhora Aparecida
 20151102;Finados
 20151115;Proclamação da República
@@ -256,51 +256,51 @@
 20151225;Natal
 20151231;Véspera de Ano Novo
 20160101;Confraternização Universal
-20160125;Aniversário de São Paulo
+20160125;Aniversário da Cidade de São Paulo
 20160208;Carnaval
 20160209;Carnaval
 20160325;Sexta-feira Santa
 20160421;Tiradentes
 20160501;Dia do Trabalho
 20160526;Corpus Christi
-20160709;Revolução Constitucionalista
-20160907;Independência
+20160709;Revolução Constitucionalista de 1932
+20160907;Independência do Brasil
 20161012;Nossa Senhora Aparecida
 20161102;Finados
 20161115;Proclamação da República
 20161120;Dia da Consciência Negra
 20161224;Véspera de Natal
 20161225;Natal
-20161230;Sem pregão no fim de ano
+20161230;Expediente interno bancário (sem pregão)
 20161231;Véspera de Ano Novo
 20170101;Confraternização Universal
-20170125;Aniversário de São Paulo
+20170125;Aniversário da Cidade de São Paulo
 20170227;Carnaval
 20170228;Carnaval
 20170414;Sexta-feira Santa
 20170421;Tiradentes
 20170501;Dia do Trabalho
 20170615;Corpus Christi
-20170709;Revolução Constitucionalista
-20170907;Independência
+20170709;Revolução Constitucionalista de 1932
+20170907;Independência do Brasil
 20171012;Nossa Senhora Aparecida
 20171102;Finados
 20171115;Proclamação da República
 20171120;Dia da Consciência Negra
 20171224;Véspera de Natal
 20171225;Natal
-20171229;Sem pregão no fim de ano
+20171229;Expediente interno bancário (sem pregão)
 20171231;Véspera de Ano Novo
 20180101;Confraternização Universal
-20180125;Aniversário de São Paulo
+20180125;Aniversário da Cidade de São Paulo
 20180212;Carnaval
 20180213;Carnaval
 20180330;Sexta-feira Santa
 20180421;Tiradentes
 20180501;Dia do Trabalho
 20180531;Corpus Christi
-20180709;Revolução Constitucionalista
-20180907;Independência
+20180709;Revolução Constitucionalista de 1932
+20180907;Independência do Brasil
 20181012;Nossa Senhora Aparecida
 20181102;Finados
 20181115;Proclamação da República
@@ -309,15 +309,15 @@
 20181225;Natal
 20181231;Véspera de Ano Novo
 20190101;Confraternização Universal
-20190125;Aniversário de São Paulo
+20190125;Aniversário da Cidade de São Paulo
 20190304;Carnaval
 20190305;Carnaval
 20190419;Sexta-feira Santa
 20190421;Tiradentes
 20190501;Dia do Trabalho
 20190620;Corpus Christi
-20190709;Revolução Constitucionalista
-20190907;Independência
+20190709;Revolução Constitucionalista de 1932
+20190907;Independência do Brasil
 20191012;Nossa Senhora Aparecida
 20191102;Finados
 20191115;Proclamação da República
@@ -326,14 +326,14 @@
 20191225;Natal
 20191231;Véspera de Ano Novo
 20200101;Confraternização Universal
-20200125;Aniversário de São Paulo
+20200125;Aniversário da Cidade de São Paulo
 20200224;Carnaval
 20200225;Carnaval
 20200410;Sexta-feira Santa
 20200421;Tiradentes
 20200501;Dia do Trabalho
 20200611;Corpus Christi
-20200907;Independência
+20200907;Independência do Brasil
 20201012;Nossa Senhora Aparecida
 20201102;Finados
 20201115;Proclamação da República
@@ -341,15 +341,15 @@
 20201225;Natal
 20201231;Véspera de Ano Novo
 20210101;Confraternização Universal
-20210125;Aniversário de São Paulo
+20210125;Aniversário da Cidade de São Paulo
 20210215;Carnaval
 20210216;Carnaval
 20210402;Sexta-feira Santa
 20210421;Tiradentes
 20210501;Dia do Trabalho
 20210603;Corpus Christi
-20210709;Revolução Constitucionalista
-20210907;Independência
+20210709;Revolução Constitucionalista de 1932
+20210907;Independência do Brasil
 20211012;Nossa Senhora Aparecida
 20211102;Finados
 20211115;Proclamação da República
@@ -364,13 +364,15 @@
 20220421;Tiradentes
 20220501;Dia do Trabalho
 20220616;Corpus Christi
-20220907;Independência
+20220709;Revolução Constitucionalista de 1932
+20220907;Independência do Brasil
 20221012;Nossa Senhora Aparecida
 20221102;Finados
 20221115;Proclamação da República
+20221120;Dia da Consciência Negra
 20221224;Véspera de Natal
 20221225;Natal
-20221230;Sem pregão no fim de ano
+20221230;Expediente interno bancário (sem pregão)
 20221231;Véspera de Ano Novo
 20230101;Confraternização Universal
 20230220;Carnaval
@@ -379,13 +381,14 @@
 20230421;Tiradentes
 20230501;Dia do Trabalho
 20230608;Corpus Christi
-20230907;Independência
+20230709;Revolução Constitucionalista de 1932
+20230907;Independência do Brasil
 20231012;Nossa Senhora Aparecida
 20231102;Finados
 20231115;Proclamação da República
 20231224;Véspera de Natal
 20231225;Natal
-20231229;Sem pregão no fim de ano
+20231229;Folga da B3
 20231231;Véspera de Ano Novo
 20240101;Confraternização Universal
 20240212;Carnaval
@@ -394,11 +397,11 @@
 20240421;Tiradentes
 20240501;Dia do Trabalho
 20240530;Corpus Christi
-20240907;Independência
+20240907;Independência do Brasil
 20241012;Nossa Senhora Aparecida
 20241102;Finados
 20241115;Proclamação da República
-20241120;Dia Nacional de Zumbi e da Consciência Negra
+20241120;Dia da Consciência Negra
 20241224;Véspera de Natal
 20241225;Natal
 20241231;Véspera de Ano Novo
@@ -409,716 +412,57 @@
 20250421;Tiradentes
 20250501;Dia do Trabalho
 20250619;Corpus Christi
-20250907;Independência
+20250907;Independência do Brasil
 20251012;Nossa Senhora Aparecida
 20251102;Finados
 20251115;Proclamação da República
-20251120;Dia Nacional de Zumbi e da Consciência Negra
+20251120;Dia da Consciência Negra
 20251224;Véspera de Natal
 20251225;Natal
 20251231;Véspera de Ano Novo
-20260101;Confraternização Universal
+20260101;Ano Novo
 20260216;Carnaval
 20260217;Carnaval
 20260403;Sexta-feira Santa
 20260421;Tiradentes
 20260501;Dia do Trabalho
 20260604;Corpus Christi
-20260907;Independência
+20260907;Independência do Brasil
 20261012;Nossa Senhora Aparecida
 20261102;Finados
 20261115;Proclamação da República
-20261120;Dia Nacional de Zumbi e da Consciência Negra
+20261120;Consciência Racial
 20261224;Véspera de Natal
 20261225;Natal
 20261231;Véspera de Ano Novo
-20270101;Confraternização Universal
+20270101;Ano Novo
 20270208;Carnaval
 20270209;Carnaval
 20270326;Sexta-feira Santa
 20270421;Tiradentes
 20270501;Dia do Trabalho
 20270527;Corpus Christi
-20270907;Independência
+20270907;Independência do Brasil
 20271012;Nossa Senhora Aparecida
 20271102;Finados
 20271115;Proclamação da República
-20271120;Dia Nacional de Zumbi e da Consciência Negra
+20271120;Consciência Negra
 20271224;Véspera de Natal
 20271225;Natal
 20271231;Véspera de Ano Novo
-20280101;Confraternização Universal
+20280101;Ano Novo
 20280228;Carnaval
 20280229;Carnaval
 20280414;Sexta-feira Santa
 20280421;Tiradentes
 20280501;Dia do Trabalho
 20280615;Corpus Christi
-20280907;Independência
+20280907;Independência do Brasil
 20281012;Nossa Senhora Aparecida
 20281102;Finados
 20281115;Proclamação da República
-20281120;Dia Nacional de Zumbi e da Consciência Negra
+20281120;Consciência Negra
 20281224;Véspera de Natal
 20281225;Natal
-20281229;Sem pregão no fim de ano
+20281229;Último dia útil do ano (sem pregão)
 20281231;Véspera de Ano Novo
-20290101;Confraternização Universal
-20290212;Carnaval
-20290213;Carnaval
-20290330;Sexta-feira Santa
-20290421;Tiradentes
-20290501;Dia do Trabalho
-20290531;Corpus Christi
-20290907;Independência
-20291012;Nossa Senhora Aparecida
-20291102;Finados
-20291115;Proclamação da República
-20291120;Dia Nacional de Zumbi e da Consciência Negra
-20291224;Véspera de Natal
-20291225;Natal
-20291231;Véspera de Ano Novo
-20300101;Confraternização Universal
-20300304;Carnaval
-20300305;Carnaval
-20300419;Sexta-feira Santa
-20300421;Tiradentes
-20300501;Dia do Trabalho
-20300620;Corpus Christi
-20300907;Independência
-20301012;Nossa Senhora Aparecida
-20301102;Finados
-20301115;Proclamação da República
-20301120;Dia Nacional de Zumbi e da Consciência Negra
-20301224;Véspera de Natal
-20301225;Natal
-20301231;Véspera de Ano Novo
-20310101;Confraternização Universal
-20310224;Carnaval
-20310225;Carnaval
-20310411;Sexta-feira Santa
-20310421;Tiradentes
-20310501;Dia do Trabalho
-20310612;Corpus Christi
-20310907;Independência
-20311012;Nossa Senhora Aparecida
-20311102;Finados
-20311115;Proclamação da República
-20311120;Dia Nacional de Zumbi e da Consciência Negra
-20311224;Véspera de Natal
-20311225;Natal
-20311231;Véspera de Ano Novo
-20320101;Confraternização Universal
-20320209;Carnaval
-20320210;Carnaval
-20320326;Sexta-feira Santa
-20320421;Tiradentes
-20320527;Corpus Christi
-20320907;Independência
-20321012;Nossa Senhora Aparecida
-20321102;Finados
-20321115;Proclamação da República
-20321120;Dia Nacional de Zumbi e da Consciência Negra
-20321224;Véspera de Natal
-20321231;Véspera de Ano Novo
-20330228;Carnaval
-20330301;Carnaval
-20330415;Sexta-feira Santa
-20330421;Tiradentes
-20330616;Corpus Christi
-20330907;Independência
-20331012;Nossa Senhora Aparecida
-20331102;Finados
-20331115;Proclamação da República
-20331120;Dia Nacional de Zumbi e da Consciência Negra
-20331224;Véspera de Natal
-20331230;Sem pregão no fim de ano
-20331231;Véspera de Ano Novo
-20340220;Carnaval
-20340221;Carnaval
-20340407;Sexta-feira Santa
-20340421;Tiradentes
-20340501;Dia do Trabalho
-20340608;Corpus Christi
-20340907;Independência
-20341012;Nossa Senhora Aparecida
-20341102;Finados
-20341115;Proclamação da República
-20341120;Dia Nacional de Zumbi e da Consciência Negra
-20341224;Véspera de Natal
-20341225;Natal
-20341229;Sem pregão no fim de ano
-20341231;Véspera de Ano Novo
-20350101;Confraternização Universal
-20350205;Carnaval
-20350206;Carnaval
-20350323;Sexta-feira Santa
-20350501;Dia do Trabalho
-20350524;Corpus Christi
-20350907;Independência
-20351012;Nossa Senhora Aparecida
-20351102;Finados
-20351115;Proclamação da República
-20351120;Dia Nacional de Zumbi e da Consciência Negra
-20351224;Véspera de Natal
-20351225;Natal
-20351231;Véspera de Ano Novo
-20360101;Confraternização Universal
-20360225;Carnaval
-20360226;Carnaval
-20360411;Sexta-feira Santa
-20360421;Tiradentes
-20360501;Dia do Trabalho
-20360612;Corpus Christi
-20361120;Dia Nacional de Zumbi e da Consciência Negra
-20361224;Véspera de Natal
-20361225;Natal
-20361231;Véspera de Ano Novo
-20370101;Confraternização Universal
-20370216;Carnaval
-20370217;Carnaval
-20370403;Sexta-feira Santa
-20370421;Tiradentes
-20370501;Dia do Trabalho
-20370604;Corpus Christi
-20370907;Independência
-20371012;Nossa Senhora Aparecida
-20371102;Finados
-20371120;Dia Nacional de Zumbi e da Consciência Negra
-20371224;Véspera de Natal
-20371225;Natal
-20371231;Véspera de Ano Novo
-20380101;Confraternização Universal
-20380308;Carnaval
-20380309;Carnaval
-20380421;Tiradentes
-20380423;Sexta-feira Santa
-20380624;Corpus Christi
-20380907;Independência
-20381012;Nossa Senhora Aparecida
-20381102;Finados
-20381115;Proclamação da República
-20381120;Dia Nacional de Zumbi e da Consciência Negra
-20381224;Véspera de Natal
-20381231;Véspera de Ano Novo
-20390221;Carnaval
-20390222;Carnaval
-20390408;Sexta-feira Santa
-20390421;Tiradentes
-20390609;Corpus Christi
-20390907;Independência
-20391012;Nossa Senhora Aparecida
-20391102;Finados
-20391115;Proclamação da República
-20391120;Dia Nacional de Zumbi e da Consciência Negra
-20391224;Véspera de Natal
-20391230;Sem pregão no fim de ano
-20391231;Véspera de Ano Novo
-20400213;Carnaval
-20400214;Carnaval
-20400330;Sexta-feira Santa
-20400501;Dia do Trabalho
-20400531;Corpus Christi
-20400907;Independência
-20401012;Nossa Senhora Aparecida
-20401102;Finados
-20401115;Proclamação da República
-20401120;Dia Nacional de Zumbi e da Consciência Negra
-20401224;Véspera de Natal
-20401225;Natal
-20401231;Véspera de Ano Novo
-20410101;Confraternização Universal
-20410304;Carnaval
-20410305;Carnaval
-20410419;Sexta-feira Santa
-20410501;Dia do Trabalho
-20410620;Corpus Christi
-20411115;Proclamação da República
-20411120;Dia Nacional de Zumbi e da Consciência Negra
-20411224;Véspera de Natal
-20411225;Natal
-20411231;Véspera de Ano Novo
-20420101;Confraternização Universal
-20420217;Carnaval
-20420218;Carnaval
-20420404;Sexta-feira Santa
-20420421;Tiradentes
-20420501;Dia do Trabalho
-20420605;Corpus Christi
-20421120;Dia Nacional de Zumbi e da Consciência Negra
-20421224;Véspera de Natal
-20421225;Natal
-20421231;Véspera de Ano Novo
-20430101;Confraternização Universal
-20430209;Carnaval
-20430210;Carnaval
-20430327;Sexta-feira Santa
-20430421;Tiradentes
-20430501;Dia do Trabalho
-20430528;Corpus Christi
-20430907;Independência
-20431012;Nossa Senhora Aparecida
-20431102;Finados
-20431120;Dia Nacional de Zumbi e da Consciência Negra
-20431224;Véspera de Natal
-20431225;Natal
-20431231;Véspera de Ano Novo
-20440101;Confraternização Universal
-20440229;Carnaval
-20440301;Carnaval
-20440415;Sexta-feira Santa
-20440421;Tiradentes
-20440616;Corpus Christi
-20440907;Independência
-20441012;Nossa Senhora Aparecida
-20441102;Finados
-20441115;Proclamação da República
-20441120;Dia Nacional de Zumbi e da Consciência Negra
-20441224;Véspera de Natal
-20441230;Sem pregão no fim de ano
-20441231;Véspera de Ano Novo
-20450220;Carnaval
-20450221;Carnaval
-20450407;Sexta-feira Santa
-20450421;Tiradentes
-20450501;Dia do Trabalho
-20450608;Corpus Christi
-20450907;Independência
-20451012;Nossa Senhora Aparecida
-20451102;Finados
-20451115;Proclamação da República
-20451120;Dia Nacional de Zumbi e da Consciência Negra
-20451224;Véspera de Natal
-20451225;Natal
-20451229;Sem pregão no fim de ano
-20451231;Véspera de Ano Novo
-20460101;Confraternização Universal
-20460205;Carnaval
-20460206;Carnaval
-20460323;Sexta-feira Santa
-20460501;Dia do Trabalho
-20460524;Corpus Christi
-20460907;Independência
-20461012;Nossa Senhora Aparecida
-20461102;Finados
-20461115;Proclamação da República
-20461120;Dia Nacional de Zumbi e da Consciência Negra
-20461224;Véspera de Natal
-20461225;Natal
-20461231;Véspera de Ano Novo
-20470101;Confraternização Universal
-20470225;Carnaval
-20470226;Carnaval
-20470412;Sexta-feira Santa
-20470501;Dia do Trabalho
-20470613;Corpus Christi
-20471115;Proclamação da República
-20471120;Dia Nacional de Zumbi e da Consciência Negra
-20471224;Véspera de Natal
-20471225;Natal
-20471231;Véspera de Ano Novo
-20480101;Confraternização Universal
-20480217;Carnaval
-20480218;Carnaval
-20480403;Sexta-feira Santa
-20480421;Tiradentes
-20480501;Dia do Trabalho
-20480604;Corpus Christi
-20480907;Independência
-20481012;Nossa Senhora Aparecida
-20481102;Finados
-20481120;Dia Nacional de Zumbi e da Consciência Negra
-20481224;Véspera de Natal
-20481225;Natal
-20481231;Véspera de Ano Novo
-20490101;Confraternização Universal
-20490301;Carnaval
-20490302;Carnaval
-20490416;Sexta-feira Santa
-20490421;Tiradentes
-20490617;Corpus Christi
-20490907;Independência
-20491012;Nossa Senhora Aparecida
-20491102;Finados
-20491115;Proclamação da República
-20491120;Dia Nacional de Zumbi e da Consciência Negra
-20491224;Véspera de Natal
-20491231;Véspera de Ano Novo
-20500221;Carnaval
-20500222;Carnaval
-20500408;Sexta-feira Santa
-20500421;Tiradentes
-20500609;Corpus Christi
-20500907;Independência
-20501012;Nossa Senhora Aparecida
-20501102;Finados
-20501115;Proclamação da República
-20501120;Dia Nacional de Zumbi e da Consciência Negra
-20501224;Véspera de Natal
-20501230;Sem pregão no fim de ano
-20501231;Véspera de Ano Novo
-20510213;Carnaval
-20510214;Carnaval
-20510331;Sexta-feira Santa
-20510421;Tiradentes
-20510501;Dia do Trabalho
-20510601;Corpus Christi
-20510907;Independência
-20511012;Nossa Senhora Aparecida
-20511102;Finados
-20511115;Proclamação da República
-20511120;Dia Nacional de Zumbi e da Consciência Negra
-20511224;Véspera de Natal
-20511225;Natal
-20511229;Sem pregão no fim de ano
-20511231;Véspera de Ano Novo
-20520101;Confraternização Universal
-20520304;Carnaval
-20520305;Carnaval
-20520419;Sexta-feira Santa
-20520501;Dia do Trabalho
-20520620;Corpus Christi
-20521115;Proclamação da República
-20521120;Dia Nacional de Zumbi e da Consciência Negra
-20521224;Véspera de Natal
-20521225;Natal
-20521231;Véspera de Ano Novo
-20530101;Confraternização Universal
-20530217;Carnaval
-20530218;Carnaval
-20530404;Sexta-feira Santa
-20530421;Tiradentes
-20530501;Dia do Trabalho
-20530605;Corpus Christi
-20531120;Dia Nacional de Zumbi e da Consciência Negra
-20531224;Véspera de Natal
-20531225;Natal
-20531231;Véspera de Ano Novo
-20540101;Confraternização Universal
-20540209;Carnaval
-20540210;Carnaval
-20540327;Sexta-feira Santa
-20540421;Tiradentes
-20540501;Dia do Trabalho
-20540528;Corpus Christi
-20540907;Independência
-20541012;Nossa Senhora Aparecida
-20541102;Finados
-20541120;Dia Nacional de Zumbi e da Consciência Negra
-20541224;Véspera de Natal
-20541225;Natal
-20541231;Véspera de Ano Novo
-20550101;Confraternização Universal
-20550301;Carnaval
-20550302;Carnaval
-20550416;Sexta-feira Santa
-20550421;Tiradentes
-20550617;Corpus Christi
-20550907;Independência
-20551012;Nossa Senhora Aparecida
-20551102;Finados
-20551115;Proclamação da República
-20551120;Dia Nacional de Zumbi e da Consciência Negra
-20551224;Véspera de Natal
-20551231;Véspera de Ano Novo
-20560214;Carnaval
-20560215;Carnaval
-20560331;Sexta-feira Santa
-20560421;Tiradentes
-20560501;Dia do Trabalho
-20560601;Corpus Christi
-20560907;Independência
-20561012;Nossa Senhora Aparecida
-20561102;Finados
-20561115;Proclamação da República
-20561120;Dia Nacional de Zumbi e da Consciência Negra
-20561224;Véspera de Natal
-20561225;Natal
-20561229;Sem pregão no fim de ano
-20561231;Véspera de Ano Novo
-20570101;Confraternização Universal
-20570305;Carnaval
-20570306;Carnaval
-20570420;Sexta-feira Santa
-20570501;Dia do Trabalho
-20570621;Corpus Christi
-20570907;Independência
-20571012;Nossa Senhora Aparecida
-20571102;Finados
-20571115;Proclamação da República
-20571120;Dia Nacional de Zumbi e da Consciência Negra
-20571224;Véspera de Natal
-20571225;Natal
-20571231;Véspera de Ano Novo
-20580101;Confraternização Universal
-20580225;Carnaval
-20580226;Carnaval
-20580412;Sexta-feira Santa
-20580501;Dia do Trabalho
-20580613;Corpus Christi
-20581115;Proclamação da República
-20581120;Dia Nacional de Zumbi e da Consciência Negra
-20581224;Véspera de Natal
-20581225;Natal
-20581231;Véspera de Ano Novo
-20590101;Confraternização Universal
-20590210;Carnaval
-20590211;Carnaval
-20590328;Sexta-feira Santa
-20590421;Tiradentes
-20590501;Dia do Trabalho
-20590529;Corpus Christi
-20591120;Dia Nacional de Zumbi e da Consciência Negra
-20591224;Véspera de Natal
-20591225;Natal
-20591231;Véspera de Ano Novo
-20600101;Confraternização Universal
-20600301;Carnaval
-20600302;Carnaval
-20600416;Sexta-feira Santa
-20600421;Tiradentes
-20600617;Corpus Christi
-20600907;Independência
-20601012;Nossa Senhora Aparecida
-20601102;Finados
-20601115;Proclamação da República
-20601120;Dia Nacional de Zumbi e da Consciência Negra
-20601224;Véspera de Natal
-20601231;Véspera de Ano Novo
-20610221;Carnaval
-20610222;Carnaval
-20610408;Sexta-feira Santa
-20610421;Tiradentes
-20610609;Corpus Christi
-20610907;Independência
-20611012;Nossa Senhora Aparecida
-20611102;Finados
-20611115;Proclamação da República
-20611120;Dia Nacional de Zumbi e da Consciência Negra
-20611224;Véspera de Natal
-20611230;Sem pregão no fim de ano
-20611231;Véspera de Ano Novo
-20620206;Carnaval
-20620207;Carnaval
-20620324;Sexta-feira Santa
-20620421;Tiradentes
-20620501;Dia do Trabalho
-20620525;Corpus Christi
-20620907;Independência
-20621012;Nossa Senhora Aparecida
-20621102;Finados
-20621115;Proclamação da República
-20621120;Dia Nacional de Zumbi e da Consciência Negra
-20621224;Véspera de Natal
-20621225;Natal
-20621229;Sem pregão no fim de ano
-20621231;Véspera de Ano Novo
-20630101;Confraternização Universal
-20630226;Carnaval
-20630227;Carnaval
-20630413;Sexta-feira Santa
-20630501;Dia do Trabalho
-20630614;Corpus Christi
-20630907;Independência
-20631012;Nossa Senhora Aparecida
-20631102;Finados
-20631115;Proclamação da República
-20631120;Dia Nacional de Zumbi e da Consciência Negra
-20631224;Véspera de Natal
-20631225;Natal
-20631231;Véspera de Ano Novo
-20640101;Confraternização Universal
-20640218;Carnaval
-20640219;Carnaval
-20640404;Sexta-feira Santa
-20640421;Tiradentes
-20640501;Dia do Trabalho
-20640605;Corpus Christi
-20641120;Dia Nacional de Zumbi e da Consciência Negra
-20641224;Véspera de Natal
-20641225;Natal
-20641231;Véspera de Ano Novo
-20650101;Confraternização Universal
-20650209;Carnaval
-20650210;Carnaval
-20650327;Sexta-feira Santa
-20650421;Tiradentes
-20650501;Dia do Trabalho
-20650528;Corpus Christi
-20650907;Independência
-20651012;Nossa Senhora Aparecida
-20651102;Finados
-20651120;Dia Nacional de Zumbi e da Consciência Negra
-20651224;Véspera de Natal
-20651225;Natal
-20651231;Véspera de Ano Novo
-20660101;Confraternização Universal
-20660222;Carnaval
-20660223;Carnaval
-20660409;Sexta-feira Santa
-20660421;Tiradentes
-20660610;Corpus Christi
-20660907;Independência
-20661012;Nossa Senhora Aparecida
-20661102;Finados
-20661115;Proclamação da República
-20661120;Dia Nacional de Zumbi e da Consciência Negra
-20661224;Véspera de Natal
-20661231;Véspera de Ano Novo
-20670214;Carnaval
-20670215;Carnaval
-20670401;Sexta-feira Santa
-20670421;Tiradentes
-20670602;Corpus Christi
-20670907;Independência
-20671012;Nossa Senhora Aparecida
-20671102;Finados
-20671115;Proclamação da República
-20671120;Dia Nacional de Zumbi e da Consciência Negra
-20671224;Véspera de Natal
-20671230;Sem pregão no fim de ano
-20671231;Véspera de Ano Novo
-20680305;Carnaval
-20680306;Carnaval
-20680420;Sexta-feira Santa
-20680501;Dia do Trabalho
-20680621;Corpus Christi
-20680907;Independência
-20681012;Nossa Senhora Aparecida
-20681102;Finados
-20681115;Proclamação da República
-20681120;Dia Nacional de Zumbi e da Consciência Negra
-20681224;Véspera de Natal
-20681225;Natal
-20681231;Véspera de Ano Novo
-20690101;Confraternização Universal
-20690225;Carnaval
-20690226;Carnaval
-20690412;Sexta-feira Santa
-20690501;Dia do Trabalho
-20690613;Corpus Christi
-20691115;Proclamação da República
-20691120;Dia Nacional de Zumbi e da Consciência Negra
-20691224;Véspera de Natal
-20691225;Natal
-20691231;Véspera de Ano Novo
-20700101;Confraternização Universal
-20700210;Carnaval
-20700211;Carnaval
-20700328;Sexta-feira Santa
-20700421;Tiradentes
-20700501;Dia do Trabalho
-20700529;Corpus Christi
-20701120;Dia Nacional de Zumbi e da Consciência Negra
-20701224;Véspera de Natal
-20701225;Natal
-20701231;Véspera de Ano Novo
-20710101;Confraternização Universal
-20710302;Carnaval
-20710303;Carnaval
-20710417;Sexta-feira Santa
-20710421;Tiradentes
-20710501;Dia do Trabalho
-20710618;Corpus Christi
-20710907;Independência
-20711012;Nossa Senhora Aparecida
-20711102;Finados
-20711120;Dia Nacional de Zumbi e da Consciência Negra
-20711224;Véspera de Natal
-20711225;Natal
-20711231;Véspera de Ano Novo
-20720101;Confraternização Universal
-20720222;Carnaval
-20720223;Carnaval
-20720408;Sexta-feira Santa
-20720421;Tiradentes
-20720609;Corpus Christi
-20720907;Independência
-20721012;Nossa Senhora Aparecida
-20721102;Finados
-20721115;Proclamação da República
-20721120;Dia Nacional de Zumbi e da Consciência Negra
-20721224;Véspera de Natal
-20721230;Sem pregão no fim de ano
-20721231;Véspera de Ano Novo
-20730206;Carnaval
-20730207;Carnaval
-20730324;Sexta-feira Santa
-20730421;Tiradentes
-20730501;Dia do Trabalho
-20730525;Corpus Christi
-20730907;Independência
-20731012;Nossa Senhora Aparecida
-20731102;Finados
-20731115;Proclamação da República
-20731120;Dia Nacional de Zumbi e da Consciência Negra
-20731224;Véspera de Natal
-20731225;Natal
-20731229;Sem pregão no fim de ano
-20731231;Véspera de Ano Novo
-20740101;Confraternização Universal
-20740226;Carnaval
-20740227;Carnaval
-20740413;Sexta-feira Santa
-20740501;Dia do Trabalho
-20740614;Corpus Christi
-20740907;Independência
-20741012;Nossa Senhora Aparecida
-20741102;Finados
-20741115;Proclamação da República
-20741120;Dia Nacional de Zumbi e da Consciência Negra
-20741224;Véspera de Natal
-20741225;Natal
-20741231;Véspera de Ano Novo
-20750101;Confraternização Universal
-20750218;Carnaval
-20750219;Carnaval
-20750405;Sexta-feira Santa
-20750501;Dia do Trabalho
-20750606;Corpus Christi
-20751115;Proclamação da República
-20751120;Dia Nacional de Zumbi e da Consciência Negra
-20751224;Véspera de Natal
-20751225;Natal
-20751231;Véspera de Ano Novo
-20760101;Confraternização Universal
-20760302;Carnaval
-20760303;Carnaval
-20760417;Sexta-feira Santa
-20760421;Tiradentes
-20760501;Dia do Trabalho
-20760618;Corpus Christi
-20760907;Independência
-20761012;Nossa Senhora Aparecida
-20761102;Finados
-20761120;Dia Nacional de Zumbi e da Consciência Negra
-20761224;Véspera de Natal
-20761225;Natal
-20761231;Véspera de Ano Novo
-20770101;Confraternização Universal
-20770222;Carnaval
-20770223;Carnaval
-20770409;Sexta-feira Santa
-20770421;Tiradentes
-20770610;Corpus Christi
-20770907;Independência
-20771012;Nossa Senhora Aparecida
-20771102;Finados
-20771115;Proclamação da República
-20771120;Dia Nacional de Zumbi e da Consciência Negra
-20771224;Véspera de Natal
-20771231;Véspera de Ano Novo
-20780214;Carnaval
-20780215;Carnaval
-20780401;Sexta-feira Santa
-20780421;Tiradentes
-20780602;Corpus Christi
-20780907;Independência
-20781012;Nossa Senhora Aparecida
-20781102;Finados
-20781115;Proclamação da República
-20781120;Dia Nacional de Zumbi e da Consciência Negra
-20781224;Véspera de Natal
-20781230;Sem pregão no fim de ano
-20781231;Véspera de Ano Novo
-20790101;Confraternização Universal

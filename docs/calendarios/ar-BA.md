@@ -2,8 +2,10 @@
 
 Calendário `ar-BA`: os dias em que as entidades financeiras não abrem ao público na Cidade Autônoma de Buenos Aires,
 segundo o Banco Central de la República Argentina (BCRA). O arquivo `src/Elekto.Calendars/Calendars/0050.calendar.ar-BA.txt`
-tem 552 datas de 2000-01-01 a 2028-12-25 (460 delas em dia útil). As descrições estão em espanhol; quando dois feriados
+tem 534 datas de 2000-01-01 a 2027-12-25 (446 delas em dia útil). As descrições estão em espanhol; quando dois feriados
 caem no mesmo dia, as descrições vêm unidas por " y ".
+
+As descrições deste documento são as completas. As do arquivo vêm da base da Elekto e podem estar abreviadas (até 40 caracteres).
 
 ## O que entra e o que fica de fora
 
@@ -78,10 +80,10 @@ duvidosas da seção própria.
 | 2024 | C 97002 | sim | lista + séries |
 | 2025 | C 99321 + C 100942 | sim | lista + séries |
 | 2026 | C 101352 + C 102390 + A 8487 | até 1/12 | lista + séries; dezembro só pela lista e pelas normas |
-| 2027 e 2028 | não publicadas | não | **só regra**; faltam os dias turísticos e as decisões de dezembro |
+| 2027 | não publicada | não | **só regra**; faltam os dias turísticos e as decisões de dezembro |
 
 Em resumo: 2000 a 2025 conferidos data a data em fonte oficial (séries do BCRA em todos; lista anual do BCRA de 2002
-em diante); 2026 conferido na lista do BCRA e nas séries até 1/12; 2027 e 2028 montados por regra. Última revisão: 2/12/2026.
+em diante); 2026 conferido na lista do BCRA e nas séries até 1/12; 2027 montado por regra. Última revisão: 23/12/2026.
 
 ## Regras de projeção
 
@@ -204,12 +206,10 @@ descrição segue a norma de cada ano: "Feriado con fines turísticos" ou "Día 
 | Data | Motivo da dúvida |
 |---|---|
 | 2020-03-20, 2020-03-25, 2020-03-26, 2020-03-27 e 2020-03-30 | Isolamento obrigatório da covid-19. A Com. "A" 6942 proibiu abrir agências ao público de 20 a 31/3/2020, suspendeu a compensação de cheques e passou para 1/4 os vencimentos de financiamentos desses dias; mas não houve feriado bancário: câmbio, MEP e serviços remotos funcionaram, a Com. "C" 86916 diz que nesses dias as entidades "operarán con el alcance previsto en la Comunicación A 6942" e as séries do BCRA têm dado. Para prazos, são dias úteis com agências fechadas. (23, 24 e 31/3 já são feriados no arquivo; de 1 a 12/4 as agências seguiram fechadas ao público em geral, com atendimento a aposentados desde 3/4, mas a compensação voltou em 1/4, Com. "A" 6949.) |
-| 2026-12-24 e 2026-12-31 | Asueto ainda não anunciado em 2/12/2026 (o BCRA costuma anunciar em meados de dezembro). Houve asueto de dia inteiro em 2019, 2020, 2021, 2024 e 2025, os anos em que as datas caíram em dia útil desde 2019 |
+| 2026-12-24 e 2026-12-31 | Asueto ainda não anunciado em 23/12/2026, embora pedido pelo sindicato (o BCRA costuma anunciar em meados de dezembro). Houve asueto de dia inteiro em 2019, 2020, 2021, 2024 e 2025, os anos em que as datas caíram em dia útil desde 2019 |
 | 2027-12-24 e 2027-12-31 | Idem |
 | 2027-11-19 ou 2027-11-22 | O 20/11/2027 cai num sábado; pelo Decreto 614/2025 a JGM pode passá-lo para a sexta 19/11 ou para a segunda 22/11, ou deixá-lo no sábado. Ainda não decidido; o arquivo traz o 20/11 (sábado) |
-| 2027, dias turísticos | Até três, em segunda ou sexta, ainda não fixados em 2/12/2026, embora o prazo legal (50 dias antes do fim de 2026) já tenha passado. Nenhuma data no arquivo |
-| 2028-06-16 ou 2028-06-19 | O 17/6/2028 cai num sábado; vale o mesmo que para o 20/11/2027. O arquivo traz o 17/6 (sábado) |
-| 2028, dias turísticos | Só se conhecem em novembro ou dezembro de 2027. Nenhuma data no arquivo |
+| 2027, dias turísticos | Até três, em segunda ou sexta, ainda não fixados em 23/12/2026, embora o prazo legal (50 dias antes do fim de 2026) já tenha passado. Nenhuma data no arquivo |
 
 ## Datas investigadas e descartadas
 
@@ -308,7 +308,7 @@ como feriado, quando os bancos abriram até as 12 h. Nenhuma data do arquivo vei
 
 O teste `CalendarioSegueAsRegrasDaPraca`, em `tests/Elekto.Calendars.Tests/CalendarRulesTests.cs`, implementa as regras e
 exceções acima, escritas de novo a partir deste documento, e confere o arquivo contra elas, data a data; o teste
-`FeriadoTemADescricaoDaRegra` confere as descrições. A cada ano, a nova Comunicación "C" do BCRA traz os dias turísticos e
+`TodoFeriadoTemDescricao` exige que cada um tenha descrição. A cada ano, a nova Comunicación "C" do BCRA traz os dias turísticos e
 os traslados do ano seguinte, e os comunicados de dezembro, os asuetos.
 
 O script `tools/conferir-series.ps1 ar-BA` baixa as séries 7 e 12 da API do BCRA e lista os dias úteis sem dado que não

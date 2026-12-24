@@ -1,6 +1,8 @@
 # Uruguai, Banco Central: regras, exceções e fontes do calendário uy-MVD
 
-Arquivo de datas: `src/Elekto.Calendars/Calendars/0070.calendar.uy-MVD.txt`, com 481 datas de 01/01/2000 a 31/12/2028: 380 em dia útil e 101 em fim de semana. UTF-8 com BOM e CRLF, como os calendários do repositório. Descrições em espanhol, no padrão dos calendários do BCU. Ficaram fora 18 datas duvidosas, listadas mais abaixo.
+Arquivo de datas: `src/Elekto.Calendars/Calendars/0070.calendar.uy-MVD.txt`, com 465 datas de 01/01/2000 a 31/12/2027: 366 em dia útil e 99 em fim de semana. UTF-8 com BOM e CRLF, como os calendários do repositório. Descrições em espanhol, no padrão dos calendários do BCU. Ficaram fora 18 datas duvidosas, listadas mais abaixo.
+
+As descrições deste documento são as completas. As do arquivo vêm da base da Elekto e podem estar abreviadas (até 40 caracteres).
 
 ## O que conta como dia sem expediente bancário
 
@@ -28,7 +30,7 @@ Para repetir a conferência, `tools/conferir-series.ps1 uy-MVD` baixa a mesma s�
 |---|---|---|
 | 2000 a 2008 | Data a data contra a série do BCU, a tabela `diasferiados.js` (2000 a 2003) e os calendários do BCU (2002 a 2008). Leis e decretos para as exceções. | Alta. A dúvida real é a quinta-feira de Turismo, que ficou fora, e duas greves de 2008. |
 | 2009 a 2026 (até 1/12/2026) | Data a data contra a série do BCU; calendários do BCU de 2009 e 2010; comunicações de Turismo (2009/053; 2010 a 2014; notícia do BCU de 2025), de 31/12 (2007 a 2025) e de greves (2015 a 2019). | Alta. Sete lacunas de 2010 a 2012 ficaram como duvidosas. |
-| 2/12/2026 a 31/12/2028 | Por regra (25/12/2026, 31/12/2026 e todo 2027 e 2028). Nem o BCU nem o IMPO publicam calendário futuro. | Alta para os feriados de lei; média-alta para 31/12/2026, 31/12/2027 e 31/12/2028, que dependem de o BCU repetir a comunicação anual (o faz desde 2003). |
+| 2/12/2026 a 31/12/2027 | Por regra (25/12/2026, 31/12/2026 e todo 2027). Nem o BCU nem o IMPO publicam calendário futuro. | Alta para os feriados de lei; média-alta para 31/12/2026 e 31/12/2027, que dependem de o BCU repetir a comunicação anual (o faz desde 2003). |
 | Fins de semana | Por regra (a série não distingue fim de semana). | Alta; não muda nenhuma conta. |
 
 ## Regras por período
@@ -146,7 +148,7 @@ Gerar, para cada ano A:
 4. 31/12: Cierre bancario de fin de año.
 5. Se A é múltiplo de 5 (2030, 2035, ...): 1/3, Transmisión del mando presidencial, no próprio dia.
 
-O teste `CalendarioSegueAsRegrasDaPraca`, em `tests/Elekto.Calendars.Tests/CalendarRulesTests.cs`, implementa essas regras, com as exceções de 2000 a 2019, e confere o arquivo contra elas, data a data e descrição a descrição. Exemplo de 2028, dias úteis: 06/01 (qui), 28/02 e 29/02 (Carnaval), 13/04 e 14/04 (Turismo), 17/04 (Desembarco, trasladado), 01/05, 22/05 (Piedras, trasladado), 19/06, 18/07, 25/08, 16/10 (Raza, trasladado), 02/11, 25/12. Em 2030, 01/03 é sexta (posse) e o 19/04 cai na sexta de Turismo, indo para 22/04.
+O teste `CalendarioSegueAsRegrasDaPraca`, em `tests/Elekto.Calendars.Tests/CalendarRulesTests.cs`, implementa essas regras, com as exceções de 2000 a 2019, e confere o arquivo contra elas, data a data. Exemplo de 2028, dias úteis: 06/01 (qui), 28/02 e 29/02 (Carnaval), 13/04 e 14/04 (Turismo), 17/04 (Desembarco, trasladado), 01/05, 22/05 (Piedras, trasladado), 19/06, 18/07, 25/08, 16/10 (Raza, trasladado), 02/11, 25/12. Em 2030, 01/03 é sexta (posse) e o 19/04 cai na sexta de Turismo, indo para 22/04.
 
 Riscos para os anos projetados:
 

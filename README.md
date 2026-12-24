@@ -85,9 +85,9 @@ Em termos de estilo, mantenha o que existe em código atualmente, que é basicam
 
 ### Novos Calendários e Edições em Calendários
 
-A Elekto monitora ativamente apenas os feriados `br-BC` (Banco Central do Brasil) e `br-SP` (B3 em São Paulo), essenciais aos nossos negócios e sempre que houver alteração relevante nestes iremos fazer um novo release.
+A Elekto revisa em dezembro de cada ano os calendários que distribui (a lista está em [docs/formato-dos-calendarios.txt](docs/formato-dos-calendarios.txt)). Os mais importantes para os nossos negócios são `br-BC` (Banco Central do Brasil) e `br-SP` (B3 em São Paulo): sempre que houver alteração relevante nestes, faremos um novo release.
 
-A 2.0 traz também os dias sem expediente bancário da Argentina (`ar-BA`), do Paraguai (`py-ASU`) e do Uruguai (`uy-MVD`), segundo o banco central de cada país; as regras, as exceções e as fontes de cada um estão em [docs/calendarios](docs/calendarios).
+Entre eles estão os dias sem expediente bancário da Argentina (`ar-BA`), do Paraguai (`py-ASU`) e do Uruguai (`uy-MVD`), segundo o banco central de cada país; as regras, as exceções e as fontes de cada um estão em [docs/calendarios](docs/calendarios).
 
 Mas aceitaremos contribuições de feriados de outras praças, basta mandar mensagem para suporte-csl@elekto.com.br contendo:
 

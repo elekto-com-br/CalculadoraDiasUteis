@@ -59,7 +59,7 @@ Em cada calendário:
 
 | Campo | O que é |
 |---|---|
-| `code` | O código, que identifica o calendário e não muda quando ele é renomeado. Os da Elekto usam o código do arquivo (`br-BC`, `br-SP`, `us-NYC`, `gb-LND`). |
+| `code` | O código, que identifica o calendário e não muda quando ele é renomeado. Os da Elekto usam o código do arquivo (`br-BC`, `br-SP`, `us-NYC`, por exemplo). |
 | `name` | O nome mostrado na tela. |
 | `kind` | `original`, para um calendário da Elekto com alterações do usuário, ou `custom`, para um calendário do usuário. |
 | `bases` | Só nos do usuário: os códigos das bases, na ordem. O calendário é a união delas, no período em que todas valem. Sem bases, ele começa só com os fins de semana. |

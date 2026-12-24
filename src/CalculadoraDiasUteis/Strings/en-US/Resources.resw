@@ -967,7 +967,7 @@
     <value>Brazil - Central Bank</value>
   </data>
   <data name="CalendarName_br_SP" xml:space="preserve">
-    <value>Brazil - B3 (São Paulo)</value>
+    <value>Brazil - B3 (trading days)</value>
   </data>
   <data name="CalendarName_us_NYC" xml:space="preserve">
     <value>United States - NYSE (New York)</value>
@@ -989,5 +989,11 @@
   </data>
   <data name="CalendarName_ar_BA" xml:space="preserve">
     <value>Argentina - Central Bank</value>
+  </data>
+  <data name="CalendarName_us_NYC_Fed" xml:space="preserve">
+    <value>United States - SOFR (New York Fed)</value>
+  </data>
+  <data name="CalendarName_us_ICE_Agr" xml:space="preserve">
+    <value>ICE - Agriculture</value>
   </data>
 </root>

@@ -983,7 +983,7 @@
     <value>Brasil - Banco Central</value>
   </data>
   <data name="CalendarName_br_SP" xml:space="preserve">
-    <value>Brasil - B3 (São Paulo)</value>
+    <value>Brasil - B3 (pregão)</value>
   </data>
   <data name="CalendarName_us_NYC" xml:space="preserve">
     <value>Estados Unidos - NYSE (Nova Iorque)</value>
@@ -1005,5 +1005,11 @@
   </data>
   <data name="CalendarName_ar_BA" xml:space="preserve">
     <value>Argentina - Banco Central</value>
+  </data>
+  <data name="CalendarName_us_NYC_Fed" xml:space="preserve">
+    <value>Estados Unidos - SOFR (Fed de Nova Iorque)</value>
+  </data>
+  <data name="CalendarName_us_ICE_Agr" xml:space="preserve">
+    <value>ICE - Agriculture</value>
   </data>
 </root>

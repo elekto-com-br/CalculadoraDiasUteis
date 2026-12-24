@@ -1,7 +1,7 @@
 ﻿Estados Unidos - NYSE (Nova Iorque)
 20000101;New Year's Day
 20000117;Martin Luther King Jr. Day
-20000221;Washington's Birthday
+20000221;Presidents' Day
 20000421;Good Friday
 20000529;Memorial Day
 20000704;Independence Day
@@ -10,7 +10,7 @@
 20001225;Christmas Day
 20010101;New Year's Day
 20010115;Martin Luther King Jr. Day
-20010219;Washington's Birthday
+20010219;Presidents' Day
 20010413;Good Friday
 20010528;Memorial Day
 20010704;Independence Day
@@ -23,7 +23,7 @@
 20011225;Christmas Day
 20020101;New Year's Day
 20020121;Martin Luther King Jr. Day
-20020218;Washington's Birthday
+20020218;Presidents' Day
 20020329;Good Friday
 20020527;Memorial Day
 20020704;Independence Day
@@ -32,7 +32,7 @@
 20021225;Christmas Day
 20030101;New Year's Day
 20030120;Martin Luther King Jr. Day
-20030217;Washington's Birthday
+20030217;Presidents' Day
 20030418;Good Friday
 20030526;Memorial Day
 20030704;Independence Day
@@ -41,16 +41,16 @@
 20031225;Christmas Day
 20040101;New Year's Day
 20040119;Martin Luther King Jr. Day
-20040216;Washington's Birthday
+20040216;Presidents' Day
 20040409;Good Friday
 20040531;Memorial Day
-20040611;National Day of Mourning for Ronald Reagan
+20040611;Day of Mourning (Ronald Reagan)
 20040705;Independence Day (observed)
 20040906;Labor Day
 20041125;Thanksgiving Day
 20041224;Christmas Day (observed)
 20050117;Martin Luther King Jr. Day
-20050221;Washington's Birthday
+20050221;Presidents' Day
 20050325;Good Friday
 20050530;Memorial Day
 20050704;Independence Day
@@ -59,7 +59,7 @@
 20051226;Christmas Day (observed)
 20060102;New Year's Day (observed)
 20060116;Martin Luther King Jr. Day
-20060220;Washington's Birthday
+20060220;Presidents' Day
 20060414;Good Friday
 20060529;Memorial Day
 20060704;Independence Day
@@ -67,9 +67,9 @@
 20061123;Thanksgiving Day
 20061225;Christmas Day
 20070101;New Year's Day
-20070102;National Day of Mourning for Gerald Ford
+20070102;Day of Mourning (Gerald Ford)
 20070115;Martin Luther King Jr. Day
-20070219;Washington's Birthday
+20070219;Presidents' Day
 20070406;Good Friday
 20070528;Memorial Day
 20070704;Independence Day
@@ -78,7 +78,7 @@
 20071225;Christmas Day
 20080101;New Year's Day
 20080121;Martin Luther King Jr. Day
-20080218;Washington's Birthday
+20080218;Presidents' Day
 20080321;Good Friday
 20080526;Memorial Day
 20080704;Independence Day
@@ -87,7 +87,7 @@
 20081225;Christmas Day
 20090101;New Year's Day
 20090119;Martin Luther King Jr. Day
-20090216;Washington's Birthday
+20090216;Presidents' Day
 20090410;Good Friday
 20090525;Memorial Day
 20090703;Independence Day (observed)
@@ -96,7 +96,7 @@
 20091225;Christmas Day
 20100101;New Year's Day
 20100118;Martin Luther King Jr. Day
-20100215;Washington's Birthday
+20100215;Presidents' Day
 20100402;Good Friday
 20100531;Memorial Day
 20100705;Independence Day (observed)
@@ -104,7 +104,7 @@
 20101125;Thanksgiving Day
 20101224;Christmas Day (observed)
 20110117;Martin Luther King Jr. Day
-20110221;Washington's Birthday
+20110221;Presidents' Day
 20110422;Good Friday
 20110530;Memorial Day
 20110704;Independence Day
@@ -113,7 +113,7 @@
 20111226;Christmas Day (observed)
 20120102;New Year's Day (observed)
 20120116;Martin Luther King Jr. Day
-20120220;Washington's Birthday
+20120220;Presidents' Day
 20120406;Good Friday
 20120528;Memorial Day
 20120704;Independence Day
@@ -124,7 +124,7 @@
 20121225;Christmas Day
 20130101;New Year's Day
 20130121;Martin Luther King Jr. Day
-20130218;Washington's Birthday
+20130218;Presidents' Day
 20130329;Good Friday
 20130527;Memorial Day
 20130704;Independence Day
@@ -133,7 +133,7 @@
 20131225;Christmas Day
 20140101;New Year's Day
 20140120;Martin Luther King Jr. Day
-20140217;Washington's Birthday
+20140217;Presidents' Day
 20140418;Good Friday
 20140526;Memorial Day
 20140704;Independence Day
@@ -142,7 +142,7 @@
 20141225;Christmas Day
 20150101;New Year's Day
 20150119;Martin Luther King Jr. Day
-20150216;Washington's Birthday
+20150216;Presidents' Day
 20150403;Good Friday
 20150525;Memorial Day
 20150703;Independence Day (observed)
@@ -151,7 +151,7 @@
 20151225;Christmas Day
 20160101;New Year's Day
 20160118;Martin Luther King Jr. Day
-20160215;Washington's Birthday
+20160215;Presidents' Day
 20160325;Good Friday
 20160530;Memorial Day
 20160704;Independence Day
@@ -160,7 +160,7 @@
 20161226;Christmas Day (observed)
 20170102;New Year's Day (observed)
 20170116;Martin Luther King Jr. Day
-20170220;Washington's Birthday
+20170220;Presidents' Day
 20170414;Good Friday
 20170529;Memorial Day
 20170704;Independence Day
@@ -169,17 +169,17 @@
 20171225;Christmas Day
 20180101;New Year's Day
 20180115;Martin Luther King Jr. Day
-20180219;Washington's Birthday
+20180219;Presidents' Day
 20180330;Good Friday
 20180528;Memorial Day
 20180704;Independence Day
 20180903;Labor Day
 20181122;Thanksgiving Day
-20181205;National Day of Mourning for George H. W. Bush
+20181205;Day of Mourning (George H. W. Bush)
 20181225;Christmas Day
 20190101;New Year's Day
 20190121;Martin Luther King Jr. Day
-20190218;Washington's Birthday
+20190218;Presidents' Day
 20190419;Good Friday
 20190527;Memorial Day
 20190704;Independence Day
@@ -188,7 +188,7 @@
 20191225;Christmas Day
 20200101;New Year's Day
 20200120;Martin Luther King Jr. Day
-20200217;Washington's Birthday
+20200217;Presidents' Day
 20200410;Good Friday
 20200525;Memorial Day
 20200703;Independence Day (observed)
@@ -197,7 +197,7 @@
 20201225;Christmas Day
 20210101;New Year's Day
 20210118;Martin Luther King Jr. Day
-20210215;Washington's Birthday
+20210215;Presidents' Day
 20210402;Good Friday
 20210531;Memorial Day
 20210705;Independence Day (observed)
@@ -205,7 +205,7 @@
 20211125;Thanksgiving Day
 20211224;Christmas Day (observed)
 20220117;Martin Luther King Jr. Day
-20220221;Washington's Birthday
+20220221;Presidents' Day
 20220415;Good Friday
 20220530;Memorial Day
 20220620;Juneteenth (observed)
@@ -215,7 +215,7 @@
 20221226;Christmas Day (observed)
 20230102;New Year's Day (observed)
 20230116;Martin Luther King Jr. Day
-20230220;Washington's Birthday
+20230220;Presidents' Day
 20230407;Good Friday
 20230529;Memorial Day
 20230619;Juneteenth
@@ -225,7 +225,7 @@
 20231225;Christmas Day
 20240101;New Year's Day
 20240115;Martin Luther King Jr. Day
-20240219;Washington's Birthday
+20240219;Presidents' Day
 20240329;Good Friday
 20240527;Memorial Day
 20240619;Juneteenth
@@ -234,9 +234,9 @@
 20241128;Thanksgiving Day
 20241225;Christmas Day
 20250101;New Year's Day
-20250109;National Day of Mourning for Jimmy Carter
+20250109;Day of Mourning (Jimmy Carter)
 20250120;Martin Luther King Jr. Day
-20250217;Washington's Birthday
+20250217;Presidents' Day
 20250418;Good Friday
 20250526;Memorial Day
 20250619;Juneteenth
@@ -246,7 +246,7 @@
 20251225;Christmas Day
 20260101;New Year's Day
 20260119;Martin Luther King Jr. Day
-20260216;Washington's Birthday
+20260216;Presidents' Day
 20260403;Good Friday
 20260525;Memorial Day
 20260619;Juneteenth
@@ -256,7 +256,7 @@
 20261225;Christmas Day
 20270101;New Year's Day
 20270118;Martin Luther King Jr. Day
-20270215;Washington's Birthday
+20270215;Presidents' Day
 20270326;Good Friday
 20270531;Memorial Day
 20270618;Juneteenth (observed)
@@ -265,7 +265,7 @@
 20271125;Thanksgiving Day
 20271224;Christmas Day (observed)
 20280117;Martin Luther King Jr. Day
-20280221;Washington's Birthday
+20280221;Presidents' Day
 20280414;Good Friday
 20280529;Memorial Day
 20280619;Juneteenth
@@ -275,7 +275,7 @@
 20281225;Christmas Day
 20290101;New Year's Day
 20290115;Martin Luther King Jr. Day
-20290219;Washington's Birthday
+20290219;Presidents' Day
 20290330;Good Friday
 20290528;Memorial Day
 20290619;Juneteenth
@@ -283,407 +283,3 @@
 20290903;Labor Day
 20291122;Thanksgiving Day
 20291225;Christmas Day
-20300101;New Year's Day
-20300121;Martin Luther King Jr. Day
-20300218;Washington's Birthday
-20300419;Good Friday
-20300527;Memorial Day
-20300619;Juneteenth
-20300704;Independence Day
-20300902;Labor Day
-20301128;Thanksgiving Day
-20301225;Christmas Day
-20310101;New Year's Day
-20310120;Martin Luther King Jr. Day
-20310217;Washington's Birthday
-20310411;Good Friday
-20310526;Memorial Day
-20310619;Juneteenth
-20310704;Independence Day
-20310901;Labor Day
-20311127;Thanksgiving Day
-20311225;Christmas Day
-20320101;New Year's Day
-20320119;Martin Luther King Jr. Day
-20320216;Washington's Birthday
-20320326;Good Friday
-20320531;Memorial Day
-20320618;Juneteenth (observed)
-20320705;Independence Day (observed)
-20320906;Labor Day
-20321125;Thanksgiving Day
-20321224;Christmas Day (observed)
-20330117;Martin Luther King Jr. Day
-20330221;Washington's Birthday
-20330415;Good Friday
-20330530;Memorial Day
-20330620;Juneteenth (observed)
-20330704;Independence Day
-20330905;Labor Day
-20331124;Thanksgiving Day
-20331226;Christmas Day (observed)
-20340102;New Year's Day (observed)
-20340116;Martin Luther King Jr. Day
-20340220;Washington's Birthday
-20340407;Good Friday
-20340529;Memorial Day
-20340619;Juneteenth
-20340704;Independence Day
-20340904;Labor Day
-20341123;Thanksgiving Day
-20341225;Christmas Day
-20350101;New Year's Day
-20350115;Martin Luther King Jr. Day
-20350219;Washington's Birthday
-20350323;Good Friday
-20350528;Memorial Day
-20350619;Juneteenth
-20350704;Independence Day
-20350903;Labor Day
-20351122;Thanksgiving Day
-20351225;Christmas Day
-20360101;New Year's Day
-20360121;Martin Luther King Jr. Day
-20360218;Washington's Birthday
-20360411;Good Friday
-20360526;Memorial Day
-20360619;Juneteenth
-20360704;Independence Day
-20360901;Labor Day
-20361127;Thanksgiving Day
-20361225;Christmas Day
-20370101;New Year's Day
-20370119;Martin Luther King Jr. Day
-20370216;Washington's Birthday
-20370403;Good Friday
-20370525;Memorial Day
-20370619;Juneteenth
-20370703;Independence Day (observed)
-20370907;Labor Day
-20371126;Thanksgiving Day
-20371225;Christmas Day
-20380101;New Year's Day
-20380118;Martin Luther King Jr. Day
-20380215;Washington's Birthday
-20380423;Good Friday
-20380531;Memorial Day
-20380618;Juneteenth (observed)
-20380705;Independence Day (observed)
-20380906;Labor Day
-20381125;Thanksgiving Day
-20381224;Christmas Day (observed)
-20390117;Martin Luther King Jr. Day
-20390221;Washington's Birthday
-20390408;Good Friday
-20390530;Memorial Day
-20390620;Juneteenth (observed)
-20390704;Independence Day
-20390905;Labor Day
-20391124;Thanksgiving Day
-20391226;Christmas Day (observed)
-20400102;New Year's Day (observed)
-20400116;Martin Luther King Jr. Day
-20400220;Washington's Birthday
-20400330;Good Friday
-20400528;Memorial Day
-20400619;Juneteenth
-20400704;Independence Day
-20400903;Labor Day
-20401122;Thanksgiving Day
-20401225;Christmas Day
-20410101;New Year's Day
-20410121;Martin Luther King Jr. Day
-20410218;Washington's Birthday
-20410419;Good Friday
-20410527;Memorial Day
-20410619;Juneteenth
-20410704;Independence Day
-20410902;Labor Day
-20411128;Thanksgiving Day
-20411225;Christmas Day
-20420101;New Year's Day
-20420120;Martin Luther King Jr. Day
-20420217;Washington's Birthday
-20420404;Good Friday
-20420526;Memorial Day
-20420619;Juneteenth
-20420704;Independence Day
-20420901;Labor Day
-20421127;Thanksgiving Day
-20421225;Christmas Day
-20430101;New Year's Day
-20430119;Martin Luther King Jr. Day
-20430216;Washington's Birthday
-20430327;Good Friday
-20430525;Memorial Day
-20430619;Juneteenth
-20430703;Independence Day (observed)
-20430907;Labor Day
-20431126;Thanksgiving Day
-20431225;Christmas Day
-20440101;New Year's Day
-20440118;Martin Luther King Jr. Day
-20440215;Washington's Birthday
-20440415;Good Friday
-20440530;Memorial Day
-20440620;Juneteenth (observed)
-20440704;Independence Day
-20440905;Labor Day
-20441124;Thanksgiving Day
-20441226;Christmas Day (observed)
-20450102;New Year's Day (observed)
-20450116;Martin Luther King Jr. Day
-20450220;Washington's Birthday
-20450407;Good Friday
-20450529;Memorial Day
-20450619;Juneteenth
-20450704;Independence Day
-20450904;Labor Day
-20451123;Thanksgiving Day
-20451225;Christmas Day
-20460101;New Year's Day
-20460115;Martin Luther King Jr. Day
-20460219;Washington's Birthday
-20460323;Good Friday
-20460528;Memorial Day
-20460619;Juneteenth
-20460704;Independence Day
-20460903;Labor Day
-20461122;Thanksgiving Day
-20461225;Christmas Day
-20470101;New Year's Day
-20470121;Martin Luther King Jr. Day
-20470218;Washington's Birthday
-20470412;Good Friday
-20470527;Memorial Day
-20470619;Juneteenth
-20470704;Independence Day
-20470902;Labor Day
-20471128;Thanksgiving Day
-20471225;Christmas Day
-20480101;New Year's Day
-20480120;Martin Luther King Jr. Day
-20480217;Washington's Birthday
-20480403;Good Friday
-20480525;Memorial Day
-20480619;Juneteenth
-20480703;Independence Day (observed)
-20480907;Labor Day
-20481126;Thanksgiving Day
-20481225;Christmas Day
-20490101;New Year's Day
-20490118;Martin Luther King Jr. Day
-20490215;Washington's Birthday
-20490416;Good Friday
-20490531;Memorial Day
-20490618;Juneteenth (observed)
-20490705;Independence Day (observed)
-20490906;Labor Day
-20491125;Thanksgiving Day
-20491224;Christmas Day (observed)
-20500117;Martin Luther King Jr. Day
-20500221;Washington's Birthday
-20500408;Good Friday
-20500530;Memorial Day
-20500620;Juneteenth (observed)
-20500704;Independence Day
-20500905;Labor Day
-20501124;Thanksgiving Day
-20501226;Christmas Day (observed)
-20510102;New Year's Day (observed)
-20510116;Martin Luther King Jr. Day
-20510220;Washington's Birthday
-20510331;Good Friday
-20510529;Memorial Day
-20510619;Juneteenth
-20510704;Independence Day
-20510904;Labor Day
-20511123;Thanksgiving Day
-20511225;Christmas Day
-20520101;New Year's Day
-20520115;Martin Luther King Jr. Day
-20520219;Washington's Birthday
-20520419;Good Friday
-20520527;Memorial Day
-20520619;Juneteenth
-20520704;Independence Day
-20520902;Labor Day
-20521128;Thanksgiving Day
-20521225;Christmas Day
-20530101;New Year's Day
-20530120;Martin Luther King Jr. Day
-20530217;Washington's Birthday
-20530404;Good Friday
-20530526;Memorial Day
-20530619;Juneteenth
-20530704;Independence Day
-20530901;Labor Day
-20531127;Thanksgiving Day
-20531225;Christmas Day
-20540101;New Year's Day
-20540119;Martin Luther King Jr. Day
-20540216;Washington's Birthday
-20540327;Good Friday
-20540525;Memorial Day
-20540619;Juneteenth
-20540703;Independence Day (observed)
-20540907;Labor Day
-20541126;Thanksgiving Day
-20541225;Christmas Day
-20550101;New Year's Day
-20550118;Martin Luther King Jr. Day
-20550215;Washington's Birthday
-20550416;Good Friday
-20550531;Memorial Day
-20550618;Juneteenth (observed)
-20550705;Independence Day (observed)
-20550906;Labor Day
-20551125;Thanksgiving Day
-20551224;Christmas Day (observed)
-20560117;Martin Luther King Jr. Day
-20560221;Washington's Birthday
-20560331;Good Friday
-20560529;Memorial Day
-20560619;Juneteenth
-20560704;Independence Day
-20560904;Labor Day
-20561123;Thanksgiving Day
-20561225;Christmas Day
-20570101;New Year's Day
-20570115;Martin Luther King Jr. Day
-20570219;Washington's Birthday
-20570420;Good Friday
-20570528;Memorial Day
-20570619;Juneteenth
-20570704;Independence Day
-20570903;Labor Day
-20571122;Thanksgiving Day
-20571225;Christmas Day
-20580101;New Year's Day
-20580121;Martin Luther King Jr. Day
-20580218;Washington's Birthday
-20580412;Good Friday
-20580527;Memorial Day
-20580619;Juneteenth
-20580704;Independence Day
-20580902;Labor Day
-20581128;Thanksgiving Day
-20581225;Christmas Day
-20590101;New Year's Day
-20590120;Martin Luther King Jr. Day
-20590217;Washington's Birthday
-20590328;Good Friday
-20590526;Memorial Day
-20590619;Juneteenth
-20590704;Independence Day
-20590901;Labor Day
-20591127;Thanksgiving Day
-20591225;Christmas Day
-20600101;New Year's Day
-20600119;Martin Luther King Jr. Day
-20600216;Washington's Birthday
-20600416;Good Friday
-20600531;Memorial Day
-20600618;Juneteenth (observed)
-20600705;Independence Day (observed)
-20600906;Labor Day
-20601125;Thanksgiving Day
-20601224;Christmas Day (observed)
-20610117;Martin Luther King Jr. Day
-20610221;Washington's Birthday
-20610408;Good Friday
-20610530;Memorial Day
-20610620;Juneteenth (observed)
-20610704;Independence Day
-20610905;Labor Day
-20611124;Thanksgiving Day
-20611226;Christmas Day (observed)
-20620102;New Year's Day (observed)
-20620116;Martin Luther King Jr. Day
-20620220;Washington's Birthday
-20620324;Good Friday
-20620529;Memorial Day
-20620619;Juneteenth
-20620704;Independence Day
-20620904;Labor Day
-20621123;Thanksgiving Day
-20621225;Christmas Day
-20630101;New Year's Day
-20630115;Martin Luther King Jr. Day
-20630219;Washington's Birthday
-20630413;Good Friday
-20630528;Memorial Day
-20630619;Juneteenth
-20630704;Independence Day
-20630903;Labor Day
-20631122;Thanksgiving Day
-20631225;Christmas Day
-20640101;New Year's Day
-20640121;Martin Luther King Jr. Day
-20640218;Washington's Birthday
-20640404;Good Friday
-20640526;Memorial Day
-20640619;Juneteenth
-20640704;Independence Day
-20640901;Labor Day
-20641127;Thanksgiving Day
-20641225;Christmas Day
-20650101;New Year's Day
-20650119;Martin Luther King Jr. Day
-20650216;Washington's Birthday
-20650327;Good Friday
-20650525;Memorial Day
-20650619;Juneteenth
-20650703;Independence Day (observed)
-20650907;Labor Day
-20651126;Thanksgiving Day
-20651225;Christmas Day
-20660101;New Year's Day
-20660118;Martin Luther King Jr. Day
-20660215;Washington's Birthday
-20660409;Good Friday
-20660531;Memorial Day
-20660618;Juneteenth (observed)
-20660705;Independence Day (observed)
-20660906;Labor Day
-20661125;Thanksgiving Day
-20661224;Christmas Day (observed)
-20670117;Martin Luther King Jr. Day
-20670221;Washington's Birthday
-20670401;Good Friday
-20670530;Memorial Day
-20670620;Juneteenth (observed)
-20670704;Independence Day
-20670905;Labor Day
-20671124;Thanksgiving Day
-20671226;Christmas Day (observed)
-20680102;New Year's Day (observed)
-20680116;Martin Luther King Jr. Day
-20680220;Washington's Birthday
-20680420;Good Friday
-20680528;Memorial Day
-20680619;Juneteenth
-20680704;Independence Day
-20680903;Labor Day
-20681122;Thanksgiving Day
-20681225;Christmas Day
-20690101;New Year's Day
-20690121;Martin Luther King Jr. Day
-20690218;Washington's Birthday
-20690412;Good Friday
-20690527;Memorial Day
-20690619;Juneteenth
-20690704;Independence Day
-20690902;Labor Day
-20691128;Thanksgiving Day
-20691225;Christmas Day
-20700101;New Year's Day
-20700120;Martin Luther King Jr. Day
-20700217;Washington's Birthday
-20700328;Good Friday
-20700526;Memorial Day
-20700619;Juneteenth
-20700704;Independence Day
-20700901;Labor Day
-20701127;Thanksgiving Day
-20701225;Christmas Day
