@@ -1,0 +1,1508 @@
+﻿Estados Unidos - SOFR (Fed de Nova Iorque)
+20000101;New Year's Day
+20000117;Martin Luther King Jr. Day
+20000221;Presidents' Day
+20000421;Good Friday
+20000529;Memorial Day
+20000704;Independence Day
+20000904;Labor Day
+20001009;Columbus Day
+20001111;Veterans Day
+20001123;Thanksgiving Day
+20001225;Christmas Day
+20010101;New Year's Day
+20010115;Martin Luther King Jr. Day
+20010219;Presidents' Day
+20010413;Good Friday
+20010528;Memorial Day
+20010704;Independence Day
+20010903;Labor Day
+20010911;September 11 attacks
+20010912;September 11 attacks
+20011008;Columbus Day
+20011112;Veterans Day (observed)
+20011122;Thanksgiving Day
+20011225;Christmas Day
+20020101;New Year's Day
+20020121;Martin Luther King Jr. Day
+20020218;Presidents' Day
+20020329;Good Friday
+20020527;Memorial Day
+20020704;Independence Day
+20020902;Labor Day
+20021014;Columbus Day
+20021111;Veterans Day
+20021128;Thanksgiving Day
+20021225;Christmas Day
+20030101;New Year's Day
+20030120;Martin Luther King Jr. Day
+20030217;Presidents' Day
+20030418;Good Friday
+20030526;Memorial Day
+20030704;Independence Day
+20030901;Labor Day
+20031013;Columbus Day
+20031111;Veterans Day
+20031127;Thanksgiving Day
+20031225;Christmas Day
+20040101;New Year's Day
+20040119;Martin Luther King Jr. Day
+20040216;Presidents' Day
+20040409;Good Friday
+20040531;Memorial Day
+20040611;Day of Mourning (Ronald Reagan)
+20040705;Independence Day (observed)
+20040906;Labor Day
+20041011;Columbus Day
+20041111;Veterans Day
+20041125;Thanksgiving Day
+20041224;Christmas Day (observed)
+20050101;New Year's Day
+20050117;Martin Luther King Jr. Day
+20050221;Presidents' Day
+20050325;Good Friday
+20050530;Memorial Day
+20050704;Independence Day
+20050905;Labor Day
+20051010;Columbus Day
+20051111;Veterans Day
+20051124;Thanksgiving Day
+20051226;Christmas Day (observed)
+20060102;New Year's Day (observed)
+20060116;Martin Luther King Jr. Day
+20060220;Presidents' Day
+20060414;Good Friday
+20060529;Memorial Day
+20060704;Independence Day
+20060904;Labor Day
+20061009;Columbus Day
+20061111;Veterans Day
+20061123;Thanksgiving Day
+20061225;Christmas Day
+20070101;New Year's Day
+20070115;Martin Luther King Jr. Day
+20070219;Presidents' Day
+20070406;Good Friday
+20070528;Memorial Day
+20070704;Independence Day
+20070903;Labor Day
+20071008;Columbus Day
+20071112;Veterans Day (observed)
+20071122;Thanksgiving Day
+20071225;Christmas Day
+20080101;New Year's Day
+20080121;Martin Luther King Jr. Day
+20080218;Presidents' Day
+20080321;Good Friday
+20080526;Memorial Day
+20080704;Independence Day
+20080901;Labor Day
+20081013;Columbus Day
+20081111;Veterans Day
+20081127;Thanksgiving Day
+20081225;Christmas Day
+20090101;New Year's Day
+20090119;Martin Luther King Jr. Day
+20090216;Presidents' Day
+20090410;Good Friday
+20090525;Memorial Day
+20090703;Independence Day (observed)
+20090907;Labor Day
+20091012;Columbus Day
+20091111;Veterans Day
+20091126;Thanksgiving Day
+20091225;Christmas Day
+20100101;New Year's Day
+20100118;Martin Luther King Jr. Day
+20100215;Presidents' Day
+20100402;Good Friday
+20100531;Memorial Day
+20100705;Independence Day (observed)
+20100906;Labor Day
+20101011;Columbus Day
+20101111;Veterans Day
+20101125;Thanksgiving Day
+20101224;Christmas Day (observed)
+20110101;New Year's Day
+20110117;Martin Luther King Jr. Day
+20110221;Presidents' Day
+20110422;Good Friday
+20110530;Memorial Day
+20110704;Independence Day
+20110905;Labor Day
+20111010;Columbus Day
+20111111;Veterans Day
+20111124;Thanksgiving Day
+20111226;Christmas Day (observed)
+20120102;New Year's Day (observed)
+20120116;Martin Luther King Jr. Day
+20120220;Presidents' Day
+20120406;Good Friday
+20120528;Memorial Day
+20120704;Independence Day
+20120903;Labor Day
+20121008;Columbus Day
+20121030;Hurricane Sandy
+20121112;Veterans Day (observed)
+20121122;Thanksgiving Day
+20121225;Christmas Day
+20130101;New Year's Day
+20130121;Martin Luther King Jr. Day
+20130218;Presidents' Day
+20130329;Good Friday
+20130527;Memorial Day
+20130704;Independence Day
+20130902;Labor Day
+20131014;Columbus Day
+20131111;Veterans Day
+20131128;Thanksgiving Day
+20131225;Christmas Day
+20140101;New Year's Day
+20140120;Martin Luther King Jr. Day
+20140217;Presidents' Day
+20140418;Good Friday
+20140526;Memorial Day
+20140704;Independence Day
+20140901;Labor Day
+20141013;Columbus Day
+20141111;Veterans Day
+20141127;Thanksgiving Day
+20141225;Christmas Day
+20150101;New Year's Day
+20150119;Martin Luther King Jr. Day
+20150216;Presidents' Day
+20150403;Good Friday
+20150525;Memorial Day
+20150703;Independence Day (observed)
+20150907;Labor Day
+20151012;Columbus Day
+20151111;Veterans Day
+20151126;Thanksgiving Day
+20151225;Christmas Day
+20160101;New Year's Day
+20160118;Martin Luther King Jr. Day
+20160215;Presidents' Day
+20160325;Good Friday
+20160530;Memorial Day
+20160704;Independence Day
+20160905;Labor Day
+20161010;Columbus Day
+20161111;Veterans Day
+20161124;Thanksgiving Day
+20161226;Christmas Day (observed)
+20170102;New Year's Day (observed)
+20170116;Martin Luther King Jr. Day
+20170220;Presidents' Day
+20170414;Good Friday
+20170529;Memorial Day
+20170704;Independence Day
+20170904;Labor Day
+20171009;Columbus Day
+20171111;Veterans Day
+20171123;Thanksgiving Day
+20171225;Christmas Day
+20180101;New Year's Day
+20180115;Martin Luther King Jr. Day
+20180219;Presidents' Day
+20180330;Good Friday
+20180528;Memorial Day
+20180704;Independence Day
+20180903;Labor Day
+20181008;Columbus Day
+20181112;Veterans Day (observed)
+20181122;Thanksgiving Day
+20181205;Day of Mourning (George H. W. Bush)
+20181225;Christmas Day
+20190101;New Year's Day
+20190121;Martin Luther King Jr. Day
+20190218;Presidents' Day
+20190419;Good Friday
+20190527;Memorial Day
+20190704;Independence Day
+20190902;Labor Day
+20191014;Columbus Day
+20191111;Veterans Day
+20191128;Thanksgiving Day
+20191225;Christmas Day
+20200101;New Year's Day
+20200120;Martin Luther King Jr. Day
+20200217;Presidents' Day
+20200410;Good Friday
+20200525;Memorial Day
+20200703;Independence Day (observed)
+20200907;Labor Day
+20201012;Columbus Day
+20201111;Veterans Day
+20201126;Thanksgiving Day
+20201225;Christmas Day
+20210101;New Year's Day
+20210118;Martin Luther King Jr. Day
+20210215;Presidents' Day
+20210402;Good Friday
+20210531;Memorial Day
+20210619;Juneteenth
+20210705;Independence Day (observed)
+20210906;Labor Day
+20211011;Columbus Day
+20211111;Veterans Day
+20211125;Thanksgiving Day
+20211224;Christmas Day (observed)
+20220101;New Year's Day
+20220117;Martin Luther King Jr. Day
+20220221;Presidents' Day
+20220415;Good Friday
+20220530;Memorial Day
+20220620;Juneteenth (observed)
+20220704;Independence Day
+20220905;Labor Day
+20221010;Columbus Day
+20221111;Veterans Day
+20221124;Thanksgiving Day
+20221226;Christmas Day (observed)
+20230102;New Year's Day (observed)
+20230116;Martin Luther King Jr. Day
+20230220;Presidents' Day
+20230407;Good Friday
+20230529;Memorial Day
+20230619;Juneteenth
+20230704;Independence Day
+20230904;Labor Day
+20231009;Columbus Day
+20231123;Thanksgiving Day
+20231225;Christmas Day
+20240101;New Year's Day
+20240115;Martin Luther King Jr. Day
+20240219;Presidents' Day
+20240329;Good Friday
+20240527;Memorial Day
+20240619;Juneteenth
+20240704;Independence Day
+20240902;Labor Day
+20241014;Columbus Day
+20241111;Veterans Day
+20241128;Thanksgiving Day
+20241225;Christmas Day
+20250101;New Year's Day
+20250120;Martin Luther King Jr. Day
+20250217;Presidents' Day
+20250418;Good Friday
+20250526;Memorial Day
+20250619;Juneteenth
+20250704;Independence Day
+20250901;Labor Day
+20251013;Columbus Day
+20251111;Veterans Day
+20251127;Thanksgiving Day
+20251225;Christmas Day
+20260101;New Year's Day
+20260119;Martin Luther King Jr. Day
+20260216;Presidents' Day
+20260403;Good Friday
+20260525;Memorial Day
+20260619;Juneteenth
+20260703;Independence Day (observed)
+20260907;Labor Day
+20261012;Columbus Day
+20261111;Veterans Day
+20261126;Thanksgiving Day
+20261225;Christmas Day
+20270101;New Year's Day
+20270118;Martin Luther King Jr. Day
+20270215;Presidents' Day
+20270326;Good Friday
+20270531;Memorial Day
+20270618;Juneteenth (observed)
+20270705;Independence Day (observed)
+20270906;Labor Day
+20271011;Columbus Day
+20271111;Veterans Day
+20271125;Thanksgiving Day
+20271224;Christmas Day (observed)
+20280101;New Year's Day
+20280117;Martin Luther King Jr. Day
+20280221;Presidents' Day
+20280414;Good Friday
+20280529;Memorial Day
+20280619;Juneteenth
+20280704;Independence Day
+20280904;Labor Day
+20281009;Columbus Day
+20281111;Veterans Day
+20281123;Thanksgiving Day
+20281225;Christmas Day
+20290101;New Year's Day
+20290115;Martin Luther King Jr. Day
+20290219;Presidents' Day
+20290330;Good Friday
+20290528;Memorial Day
+20290619;Juneteenth
+20290704;Independence Day
+20290903;Labor Day
+20291008;Columbus Day
+20291112;Veterans Day (observed)
+20291122;Thanksgiving Day
+20291225;Christmas Day
+20300101;New Year's Day
+20300121;Martin Luther King Jr. Day
+20300218;Presidents' Day
+20300419;Good Friday
+20300527;Memorial Day
+20300619;Juneteenth
+20300704;Independence Day
+20300902;Labor Day
+20301014;Columbus Day
+20301111;Veterans Day
+20301128;Thanksgiving Day
+20301225;Christmas Day
+20310101;New Year's Day
+20310120;Martin Luther King Jr. Day
+20310217;Presidents' Day
+20310411;Good Friday
+20310526;Memorial Day
+20310619;Juneteenth
+20310704;Independence Day
+20310901;Labor Day
+20311013;Columbus Day
+20311111;Veterans Day
+20311127;Thanksgiving Day
+20311225;Christmas Day
+20320101;New Year's Day
+20320119;Martin Luther King Jr. Day
+20320216;Presidents' Day
+20320326;Good Friday
+20320531;Memorial Day
+20320618;Juneteenth (observed)
+20320705;Independence Day (observed)
+20320906;Labor Day
+20321011;Columbus Day
+20321111;Veterans Day
+20321125;Thanksgiving Day
+20321224;Christmas Day (observed)
+20330101;New Year's Day
+20330117;Martin Luther King Jr. Day
+20330221;Presidents' Day
+20330415;Good Friday
+20330530;Memorial Day
+20330620;Juneteenth (observed)
+20330704;Independence Day
+20330905;Labor Day
+20331010;Columbus Day
+20331111;Veterans Day
+20331124;Thanksgiving Day
+20331226;Christmas Day (observed)
+20340102;New Year's Day (observed)
+20340116;Martin Luther King Jr. Day
+20340220;Presidents' Day
+20340407;Good Friday
+20340529;Memorial Day
+20340619;Juneteenth
+20340704;Independence Day
+20340904;Labor Day
+20341009;Columbus Day
+20341111;Veterans Day
+20341123;Thanksgiving Day
+20341225;Christmas Day
+20350101;New Year's Day
+20350115;Martin Luther King Jr. Day
+20350219;Presidents' Day
+20350323;Good Friday
+20350528;Memorial Day
+20350619;Juneteenth
+20350704;Independence Day
+20350903;Labor Day
+20351008;Columbus Day
+20351112;Veterans Day (observed)
+20351122;Thanksgiving Day
+20351225;Christmas Day
+20360101;New Year's Day
+20360121;Martin Luther King Jr. Day
+20360218;Presidents' Day
+20360411;Good Friday
+20360526;Memorial Day
+20360619;Juneteenth
+20360704;Independence Day
+20360901;Labor Day
+20361013;Columbus Day
+20361111;Veterans Day
+20361127;Thanksgiving Day
+20361225;Christmas Day
+20370101;New Year's Day
+20370119;Martin Luther King Jr. Day
+20370216;Presidents' Day
+20370403;Good Friday
+20370525;Memorial Day
+20370619;Juneteenth
+20370703;Independence Day (observed)
+20370907;Labor Day
+20371012;Columbus Day
+20371111;Veterans Day
+20371126;Thanksgiving Day
+20371225;Christmas Day
+20380101;New Year's Day
+20380118;Martin Luther King Jr. Day
+20380215;Presidents' Day
+20380423;Good Friday
+20380531;Memorial Day
+20380618;Juneteenth (observed)
+20380705;Independence Day (observed)
+20380906;Labor Day
+20381011;Columbus Day
+20381111;Veterans Day
+20381125;Thanksgiving Day
+20381224;Christmas Day (observed)
+20390101;New Year's Day
+20390117;Martin Luther King Jr. Day
+20390221;Presidents' Day
+20390408;Good Friday
+20390530;Memorial Day
+20390620;Juneteenth (observed)
+20390704;Independence Day
+20390905;Labor Day
+20391010;Columbus Day
+20391111;Veterans Day
+20391124;Thanksgiving Day
+20391226;Christmas Day (observed)
+20400102;New Year's Day (observed)
+20400116;Martin Luther King Jr. Day
+20400220;Presidents' Day
+20400330;Good Friday
+20400528;Memorial Day
+20400619;Juneteenth
+20400704;Independence Day
+20400903;Labor Day
+20401008;Columbus Day
+20401112;Veterans Day (observed)
+20401122;Thanksgiving Day
+20401225;Christmas Day
+20410101;New Year's Day
+20410121;Martin Luther King Jr. Day
+20410218;Presidents' Day
+20410419;Good Friday
+20410527;Memorial Day
+20410619;Juneteenth
+20410704;Independence Day
+20410902;Labor Day
+20411014;Columbus Day
+20411111;Veterans Day
+20411128;Thanksgiving Day
+20411225;Christmas Day
+20420101;New Year's Day
+20420120;Martin Luther King Jr. Day
+20420217;Presidents' Day
+20420404;Good Friday
+20420526;Memorial Day
+20420619;Juneteenth
+20420704;Independence Day
+20420901;Labor Day
+20421013;Columbus Day
+20421111;Veterans Day
+20421127;Thanksgiving Day
+20421225;Christmas Day
+20430101;New Year's Day
+20430119;Martin Luther King Jr. Day
+20430216;Presidents' Day
+20430327;Good Friday
+20430525;Memorial Day
+20430619;Juneteenth
+20430703;Independence Day (observed)
+20430907;Labor Day
+20431012;Columbus Day
+20431111;Veterans Day
+20431126;Thanksgiving Day
+20431225;Christmas Day
+20440101;New Year's Day
+20440118;Martin Luther King Jr. Day
+20440215;Presidents' Day
+20440415;Good Friday
+20440530;Memorial Day
+20440620;Juneteenth (observed)
+20440704;Independence Day
+20440905;Labor Day
+20441010;Columbus Day
+20441111;Veterans Day
+20441124;Thanksgiving Day
+20441226;Christmas Day (observed)
+20450102;New Year's Day (observed)
+20450116;Martin Luther King Jr. Day
+20450220;Presidents' Day
+20450407;Good Friday
+20450529;Memorial Day
+20450619;Juneteenth
+20450704;Independence Day
+20450904;Labor Day
+20451009;Columbus Day
+20451111;Veterans Day
+20451123;Thanksgiving Day
+20451225;Christmas Day
+20460101;New Year's Day
+20460115;Martin Luther King Jr. Day
+20460219;Presidents' Day
+20460323;Good Friday
+20460528;Memorial Day
+20460619;Juneteenth
+20460704;Independence Day
+20460903;Labor Day
+20461008;Columbus Day
+20461112;Veterans Day (observed)
+20461122;Thanksgiving Day
+20461225;Christmas Day
+20470101;New Year's Day
+20470121;Martin Luther King Jr. Day
+20470218;Presidents' Day
+20470412;Good Friday
+20470527;Memorial Day
+20470619;Juneteenth
+20470704;Independence Day
+20470902;Labor Day
+20471014;Columbus Day
+20471111;Veterans Day
+20471128;Thanksgiving Day
+20471225;Christmas Day
+20480101;New Year's Day
+20480120;Martin Luther King Jr. Day
+20480217;Presidents' Day
+20480403;Good Friday
+20480525;Memorial Day
+20480619;Juneteenth
+20480703;Independence Day (observed)
+20480907;Labor Day
+20481012;Columbus Day
+20481111;Veterans Day
+20481126;Thanksgiving Day
+20481225;Christmas Day
+20490101;New Year's Day
+20490118;Martin Luther King Jr. Day
+20490215;Presidents' Day
+20490416;Good Friday
+20490531;Memorial Day
+20490618;Juneteenth (observed)
+20490705;Independence Day (observed)
+20490906;Labor Day
+20491011;Columbus Day
+20491111;Veterans Day
+20491125;Thanksgiving Day
+20491224;Christmas Day (observed)
+20500101;New Year's Day
+20500117;Martin Luther King Jr. Day
+20500221;Presidents' Day
+20500408;Good Friday
+20500530;Memorial Day
+20500620;Juneteenth (observed)
+20500704;Independence Day
+20500905;Labor Day
+20501010;Columbus Day
+20501111;Veterans Day
+20501124;Thanksgiving Day
+20501226;Christmas Day (observed)
+20510102;New Year's Day (observed)
+20510116;Martin Luther King Jr. Day
+20510220;Presidents' Day
+20510331;Good Friday
+20510529;Memorial Day
+20510619;Juneteenth
+20510704;Independence Day
+20510904;Labor Day
+20511009;Columbus Day
+20511111;Veterans Day
+20511123;Thanksgiving Day
+20511225;Christmas Day
+20520101;New Year's Day
+20520115;Martin Luther King Jr. Day
+20520219;Presidents' Day
+20520419;Good Friday
+20520527;Memorial Day
+20520619;Juneteenth
+20520704;Independence Day
+20520902;Labor Day
+20521014;Columbus Day
+20521111;Veterans Day
+20521128;Thanksgiving Day
+20521225;Christmas Day
+20530101;New Year's Day
+20530120;Martin Luther King Jr. Day
+20530217;Presidents' Day
+20530404;Good Friday
+20530526;Memorial Day
+20530619;Juneteenth
+20530704;Independence Day
+20530901;Labor Day
+20531013;Columbus Day
+20531111;Veterans Day
+20531127;Thanksgiving Day
+20531225;Christmas Day
+20540101;New Year's Day
+20540119;Martin Luther King Jr. Day
+20540216;Presidents' Day
+20540327;Good Friday
+20540525;Memorial Day
+20540619;Juneteenth
+20540703;Independence Day (observed)
+20540907;Labor Day
+20541012;Columbus Day
+20541111;Veterans Day
+20541126;Thanksgiving Day
+20541225;Christmas Day
+20550101;New Year's Day
+20550118;Martin Luther King Jr. Day
+20550215;Presidents' Day
+20550416;Good Friday
+20550531;Memorial Day
+20550618;Juneteenth (observed)
+20550705;Independence Day (observed)
+20550906;Labor Day
+20551011;Columbus Day
+20551111;Veterans Day
+20551125;Thanksgiving Day
+20551224;Christmas Day (observed)
+20560101;New Year's Day
+20560117;Martin Luther King Jr. Day
+20560221;Presidents' Day
+20560331;Good Friday
+20560529;Memorial Day
+20560619;Juneteenth
+20560704;Independence Day
+20560904;Labor Day
+20561009;Columbus Day
+20561111;Veterans Day
+20561123;Thanksgiving Day
+20561225;Christmas Day
+20570101;New Year's Day
+20570115;Martin Luther King Jr. Day
+20570219;Presidents' Day
+20570420;Good Friday
+20570528;Memorial Day
+20570619;Juneteenth
+20570704;Independence Day
+20570903;Labor Day
+20571008;Columbus Day
+20571112;Veterans Day (observed)
+20571122;Thanksgiving Day
+20571225;Christmas Day
+20580101;New Year's Day
+20580121;Martin Luther King Jr. Day
+20580218;Presidents' Day
+20580412;Good Friday
+20580527;Memorial Day
+20580619;Juneteenth
+20580704;Independence Day
+20580902;Labor Day
+20581014;Columbus Day
+20581111;Veterans Day
+20581128;Thanksgiving Day
+20581225;Christmas Day
+20590101;New Year's Day
+20590120;Martin Luther King Jr. Day
+20590217;Presidents' Day
+20590328;Good Friday
+20590526;Memorial Day
+20590619;Juneteenth
+20590704;Independence Day
+20590901;Labor Day
+20591013;Columbus Day
+20591111;Veterans Day
+20591127;Thanksgiving Day
+20591225;Christmas Day
+20600101;New Year's Day
+20600119;Martin Luther King Jr. Day
+20600216;Presidents' Day
+20600416;Good Friday
+20600531;Memorial Day
+20600618;Juneteenth (observed)
+20600705;Independence Day (observed)
+20600906;Labor Day
+20601011;Columbus Day
+20601111;Veterans Day
+20601125;Thanksgiving Day
+20601224;Christmas Day (observed)
+20610101;New Year's Day
+20610117;Martin Luther King Jr. Day
+20610221;Presidents' Day
+20610408;Good Friday
+20610530;Memorial Day
+20610620;Juneteenth (observed)
+20610704;Independence Day
+20610905;Labor Day
+20611010;Columbus Day
+20611111;Veterans Day
+20611124;Thanksgiving Day
+20611226;Christmas Day (observed)
+20620102;New Year's Day (observed)
+20620116;Martin Luther King Jr. Day
+20620220;Presidents' Day
+20620324;Good Friday
+20620529;Memorial Day
+20620619;Juneteenth
+20620704;Independence Day
+20620904;Labor Day
+20621009;Columbus Day
+20621111;Veterans Day
+20621123;Thanksgiving Day
+20621225;Christmas Day
+20630101;New Year's Day
+20630115;Martin Luther King Jr. Day
+20630219;Presidents' Day
+20630413;Good Friday
+20630528;Memorial Day
+20630619;Juneteenth
+20630704;Independence Day
+20630903;Labor Day
+20631008;Columbus Day
+20631112;Veterans Day (observed)
+20631122;Thanksgiving Day
+20631225;Christmas Day
+20640101;New Year's Day
+20640121;Martin Luther King Jr. Day
+20640218;Presidents' Day
+20640404;Good Friday
+20640526;Memorial Day
+20640619;Juneteenth
+20640704;Independence Day
+20640901;Labor Day
+20641013;Columbus Day
+20641111;Veterans Day
+20641127;Thanksgiving Day
+20641225;Christmas Day
+20650101;New Year's Day
+20650119;Martin Luther King Jr. Day
+20650216;Presidents' Day
+20650327;Good Friday
+20650525;Memorial Day
+20650619;Juneteenth
+20650703;Independence Day (observed)
+20650907;Labor Day
+20651012;Columbus Day
+20651111;Veterans Day
+20651126;Thanksgiving Day
+20651225;Christmas Day
+20660101;New Year's Day
+20660118;Martin Luther King Jr. Day
+20660215;Presidents' Day
+20660409;Good Friday
+20660531;Memorial Day
+20660618;Juneteenth (observed)
+20660705;Independence Day (observed)
+20660906;Labor Day
+20661011;Columbus Day
+20661111;Veterans Day
+20661125;Thanksgiving Day
+20661224;Christmas Day (observed)
+20670101;New Year's Day
+20670117;Martin Luther King Jr. Day
+20670221;Presidents' Day
+20670401;Good Friday
+20670530;Memorial Day
+20670620;Juneteenth (observed)
+20670704;Independence Day
+20670905;Labor Day
+20671010;Columbus Day
+20671111;Veterans Day
+20671124;Thanksgiving Day
+20671226;Christmas Day (observed)
+20680102;New Year's Day (observed)
+20680116;Martin Luther King Jr. Day
+20680220;Presidents' Day
+20680420;Good Friday
+20680528;Memorial Day
+20680619;Juneteenth
+20680704;Independence Day
+20680903;Labor Day
+20681008;Columbus Day
+20681112;Veterans Day (observed)
+20681122;Thanksgiving Day
+20681225;Christmas Day
+20690101;New Year's Day
+20690121;Martin Luther King Jr. Day
+20690218;Presidents' Day
+20690412;Good Friday
+20690527;Memorial Day
+20690619;Juneteenth
+20690704;Independence Day
+20690902;Labor Day
+20691014;Columbus Day
+20691111;Veterans Day
+20691128;Thanksgiving Day
+20691225;Christmas Day
+20700101;New Year's Day
+20700120;Martin Luther King Jr. Day
+20700217;Presidents' Day
+20700328;Good Friday
+20700526;Memorial Day
+20700619;Juneteenth
+20700704;Independence Day
+20700901;Labor Day
+20701013;Columbus Day
+20701111;Veterans Day
+20701127;Thanksgiving Day
+20701225;Christmas Day
+20710101;New Year's Day
+20710119;Martin Luther King Jr. Day
+20710216;Presidents' Day
+20710417;Good Friday
+20710525;Memorial Day
+20710619;Juneteenth
+20710703;Independence Day (observed)
+20710907;Labor Day
+20711012;Columbus Day
+20711111;Veterans Day
+20711126;Thanksgiving Day
+20711225;Christmas Day
+20720101;New Year's Day
+20720118;Martin Luther King Jr. Day
+20720215;Presidents' Day
+20720408;Good Friday
+20720530;Memorial Day
+20720620;Juneteenth (observed)
+20720704;Independence Day
+20720905;Labor Day
+20721010;Columbus Day
+20721111;Veterans Day
+20721124;Thanksgiving Day
+20721226;Christmas Day (observed)
+20730102;New Year's Day (observed)
+20730116;Martin Luther King Jr. Day
+20730220;Presidents' Day
+20730324;Good Friday
+20730529;Memorial Day
+20730619;Juneteenth
+20730704;Independence Day
+20730904;Labor Day
+20731009;Columbus Day
+20731111;Veterans Day
+20731123;Thanksgiving Day
+20731225;Christmas Day
+20740101;New Year's Day
+20740115;Martin Luther King Jr. Day
+20740219;Presidents' Day
+20740413;Good Friday
+20740528;Memorial Day
+20740619;Juneteenth
+20740704;Independence Day
+20740903;Labor Day
+20741008;Columbus Day
+20741112;Veterans Day (observed)
+20741122;Thanksgiving Day
+20741225;Christmas Day
+20750101;New Year's Day
+20750121;Martin Luther King Jr. Day
+20750218;Presidents' Day
+20750405;Good Friday
+20750527;Memorial Day
+20750619;Juneteenth
+20750704;Independence Day
+20750902;Labor Day
+20751014;Columbus Day
+20751111;Veterans Day
+20751128;Thanksgiving Day
+20751225;Christmas Day
+20760101;New Year's Day
+20760120;Martin Luther King Jr. Day
+20760217;Presidents' Day
+20760417;Good Friday
+20760525;Memorial Day
+20760619;Juneteenth
+20760703;Independence Day (observed)
+20760907;Labor Day
+20761012;Columbus Day
+20761111;Veterans Day
+20761126;Thanksgiving Day
+20761225;Christmas Day
+20770101;New Year's Day
+20770118;Martin Luther King Jr. Day
+20770215;Presidents' Day
+20770409;Good Friday
+20770531;Memorial Day
+20770618;Juneteenth (observed)
+20770705;Independence Day (observed)
+20770906;Labor Day
+20771011;Columbus Day
+20771111;Veterans Day
+20771125;Thanksgiving Day
+20771224;Christmas Day (observed)
+20780101;New Year's Day
+20780117;Martin Luther King Jr. Day
+20780221;Presidents' Day
+20780401;Good Friday
+20780530;Memorial Day
+20780620;Juneteenth (observed)
+20780704;Independence Day
+20780905;Labor Day
+20781010;Columbus Day
+20781111;Veterans Day
+20781124;Thanksgiving Day
+20781226;Christmas Day (observed)
+20790102;New Year's Day (observed)
+20790116;Martin Luther King Jr. Day
+20790220;Presidents' Day
+20790421;Good Friday
+20790529;Memorial Day
+20790619;Juneteenth
+20790704;Independence Day
+20790904;Labor Day
+20791009;Columbus Day
+20791111;Veterans Day
+20791123;Thanksgiving Day
+20791225;Christmas Day
+20800101;New Year's Day
+20800115;Martin Luther King Jr. Day
+20800219;Presidents' Day
+20800405;Good Friday
+20800527;Memorial Day
+20800619;Juneteenth
+20800704;Independence Day
+20800902;Labor Day
+20801014;Columbus Day
+20801111;Veterans Day
+20801128;Thanksgiving Day
+20801225;Christmas Day
+20810101;New Year's Day
+20810120;Martin Luther King Jr. Day
+20810217;Presidents' Day
+20810328;Good Friday
+20810526;Memorial Day
+20810619;Juneteenth
+20810704;Independence Day
+20810901;Labor Day
+20811013;Columbus Day
+20811111;Veterans Day
+20811127;Thanksgiving Day
+20811225;Christmas Day
+20820101;New Year's Day
+20820119;Martin Luther King Jr. Day
+20820216;Presidents' Day
+20820417;Good Friday
+20820525;Memorial Day
+20820619;Juneteenth
+20820703;Independence Day (observed)
+20820907;Labor Day
+20821012;Columbus Day
+20821111;Veterans Day
+20821126;Thanksgiving Day
+20821225;Christmas Day
+20830101;New Year's Day
+20830118;Martin Luther King Jr. Day
+20830215;Presidents' Day
+20830402;Good Friday
+20830531;Memorial Day
+20830618;Juneteenth (observed)
+20830705;Independence Day (observed)
+20830906;Labor Day
+20831011;Columbus Day
+20831111;Veterans Day
+20831125;Thanksgiving Day
+20831224;Christmas Day (observed)
+20840101;New Year's Day
+20840117;Martin Luther King Jr. Day
+20840221;Presidents' Day
+20840324;Good Friday
+20840529;Memorial Day
+20840619;Juneteenth
+20840704;Independence Day
+20840904;Labor Day
+20841009;Columbus Day
+20841111;Veterans Day
+20841123;Thanksgiving Day
+20841225;Christmas Day
+20850101;New Year's Day
+20850115;Martin Luther King Jr. Day
+20850219;Presidents' Day
+20850413;Good Friday
+20850528;Memorial Day
+20850619;Juneteenth
+20850704;Independence Day
+20850903;Labor Day
+20851008;Columbus Day
+20851112;Veterans Day (observed)
+20851122;Thanksgiving Day
+20851225;Christmas Day
+20860101;New Year's Day
+20860121;Martin Luther King Jr. Day
+20860218;Presidents' Day
+20860329;Good Friday
+20860527;Memorial Day
+20860619;Juneteenth
+20860704;Independence Day
+20860902;Labor Day
+20861014;Columbus Day
+20861111;Veterans Day
+20861128;Thanksgiving Day
+20861225;Christmas Day
+20870101;New Year's Day
+20870120;Martin Luther King Jr. Day
+20870217;Presidents' Day
+20870418;Good Friday
+20870526;Memorial Day
+20870619;Juneteenth
+20870704;Independence Day
+20870901;Labor Day
+20871013;Columbus Day
+20871111;Veterans Day
+20871127;Thanksgiving Day
+20871225;Christmas Day
+20880101;New Year's Day
+20880119;Martin Luther King Jr. Day
+20880216;Presidents' Day
+20880409;Good Friday
+20880531;Memorial Day
+20880618;Juneteenth (observed)
+20880705;Independence Day (observed)
+20880906;Labor Day
+20881011;Columbus Day
+20881111;Veterans Day
+20881125;Thanksgiving Day
+20881224;Christmas Day (observed)
+20890101;New Year's Day
+20890117;Martin Luther King Jr. Day
+20890221;Presidents' Day
+20890401;Good Friday
+20890530;Memorial Day
+20890620;Juneteenth (observed)
+20890704;Independence Day
+20890905;Labor Day
+20891010;Columbus Day
+20891111;Veterans Day
+20891124;Thanksgiving Day
+20891226;Christmas Day (observed)
+20900102;New Year's Day (observed)
+20900116;Martin Luther King Jr. Day
+20900220;Presidents' Day
+20900414;Good Friday
+20900529;Memorial Day
+20900619;Juneteenth
+20900704;Independence Day
+20900904;Labor Day
+20901009;Columbus Day
+20901111;Veterans Day
+20901123;Thanksgiving Day
+20901225;Christmas Day
+20910101;New Year's Day
+20910115;Martin Luther King Jr. Day
+20910219;Presidents' Day
+20910406;Good Friday
+20910528;Memorial Day
+20910619;Juneteenth
+20910704;Independence Day
+20910903;Labor Day
+20911008;Columbus Day
+20911112;Veterans Day (observed)
+20911122;Thanksgiving Day
+20911225;Christmas Day
+20920101;New Year's Day
+20920121;Martin Luther King Jr. Day
+20920218;Presidents' Day
+20920328;Good Friday
+20920526;Memorial Day
+20920619;Juneteenth
+20920704;Independence Day
+20920901;Labor Day
+20921013;Columbus Day
+20921111;Veterans Day
+20921127;Thanksgiving Day
+20921225;Christmas Day
+20930101;New Year's Day
+20930119;Martin Luther King Jr. Day
+20930216;Presidents' Day
+20930410;Good Friday
+20930525;Memorial Day
+20930619;Juneteenth
+20930703;Independence Day (observed)
+20930907;Labor Day
+20931012;Columbus Day
+20931111;Veterans Day
+20931126;Thanksgiving Day
+20931225;Christmas Day
+20940101;New Year's Day
+20940118;Martin Luther King Jr. Day
+20940215;Presidents' Day
+20940402;Good Friday
+20940531;Memorial Day
+20940618;Juneteenth (observed)
+20940705;Independence Day (observed)
+20940906;Labor Day
+20941011;Columbus Day
+20941111;Veterans Day
+20941125;Thanksgiving Day
+20941224;Christmas Day (observed)
+20950101;New Year's Day
+20950117;Martin Luther King Jr. Day
+20950221;Presidents' Day
+20950422;Good Friday
+20950530;Memorial Day
+20950620;Juneteenth (observed)
+20950704;Independence Day
+20950905;Labor Day
+20951010;Columbus Day
+20951111;Veterans Day
+20951124;Thanksgiving Day
+20951226;Christmas Day (observed)
+20960102;New Year's Day (observed)
+20960116;Martin Luther King Jr. Day
+20960220;Presidents' Day
+20960413;Good Friday
+20960528;Memorial Day
+20960619;Juneteenth
+20960704;Independence Day
+20960903;Labor Day
+20961008;Columbus Day
+20961112;Veterans Day (observed)
+20961122;Thanksgiving Day
+20961225;Christmas Day
+20970101;New Year's Day
+20970121;Martin Luther King Jr. Day
+20970218;Presidents' Day
+20970329;Good Friday
+20970527;Memorial Day
+20970619;Juneteenth
+20970704;Independence Day
+20970902;Labor Day
+20971014;Columbus Day
+20971111;Veterans Day
+20971128;Thanksgiving Day
+20971225;Christmas Day
+20980101;New Year's Day
+20980120;Martin Luther King Jr. Day
+20980217;Presidents' Day
+20980418;Good Friday
+20980526;Memorial Day
+20980619;Juneteenth
+20980704;Independence Day
+20980901;Labor Day
+20981013;Columbus Day
+20981111;Veterans Day
+20981127;Thanksgiving Day
+20981225;Christmas Day
+20990101;New Year's Day
+20990119;Martin Luther King Jr. Day
+20990216;Presidents' Day
+20990410;Good Friday
+20990525;Memorial Day
+20990619;Juneteenth
+20990703;Independence Day (observed)
+20990907;Labor Day
+20991012;Columbus Day
+20991111;Veterans Day
+20991126;Thanksgiving Day
+20991225;Christmas Day
+21000101;New Year's Day
+21000118;Martin Luther King Jr. Day
+21000215;Presidents' Day
+21000326;Good Friday
+21000531;Memorial Day
+21000618;Juneteenth (observed)
+21000705;Independence Day (observed)
+21000906;Labor Day
+21001011;Columbus Day
+21001111;Veterans Day
+21001125;Thanksgiving Day
+21001224;Christmas Day (observed)
+21010101;New Year's Day
+21010117;Martin Luther King Jr. Day
+21010221;Presidents' Day
+21010415;Good Friday
+21010530;Memorial Day
+21010620;Juneteenth (observed)
+21010704;Independence Day
+21010905;Labor Day
+21011010;Columbus Day
+21011111;Veterans Day
+21011124;Thanksgiving Day
+21011226;Christmas Day (observed)
+21020102;New Year's Day (observed)
+21020116;Martin Luther King Jr. Day
+21020220;Presidents' Day
+21020407;Good Friday
+21020529;Memorial Day
+21020619;Juneteenth
+21020704;Independence Day
+21020904;Labor Day
+21021009;Columbus Day
+21021111;Veterans Day
+21021123;Thanksgiving Day
+21021225;Christmas Day
+21030101;New Year's Day
+21030115;Martin Luther King Jr. Day
+21030219;Presidents' Day
+21030323;Good Friday
+21030528;Memorial Day
+21030619;Juneteenth
+21030704;Independence Day
+21030903;Labor Day
+21031008;Columbus Day
+21031112;Veterans Day (observed)
+21031122;Thanksgiving Day
+21031225;Christmas Day
+21040101;New Year's Day
+21040121;Martin Luther King Jr. Day
+21040218;Presidents' Day
+21040411;Good Friday
+21040526;Memorial Day
+21040619;Juneteenth
+21040704;Independence Day
+21040901;Labor Day
+21041013;Columbus Day
+21041111;Veterans Day
+21041127;Thanksgiving Day
+21041225;Christmas Day
+21050101;New Year's Day
+21050119;Martin Luther King Jr. Day
+21050216;Presidents' Day
+21050403;Good Friday
+21050525;Memorial Day
+21050619;Juneteenth
+21050703;Independence Day (observed)
+21050907;Labor Day
+21051012;Columbus Day
+21051111;Veterans Day
+21051126;Thanksgiving Day
+21051225;Christmas Day
+21060101;New Year's Day
+21060118;Martin Luther King Jr. Day
+21060215;Presidents' Day
+21060416;Good Friday
+21060531;Memorial Day
+21060618;Juneteenth (observed)
+21060705;Independence Day (observed)
+21060906;Labor Day
+21061011;Columbus Day
+21061111;Veterans Day
+21061125;Thanksgiving Day
+21061224;Christmas Day (observed)
+21070101;New Year's Day
+21070117;Martin Luther King Jr. Day
+21070221;Presidents' Day
+21070408;Good Friday
+21070530;Memorial Day
+21070620;Juneteenth (observed)
+21070704;Independence Day
+21070905;Labor Day
+21071010;Columbus Day
+21071111;Veterans Day
+21071124;Thanksgiving Day
+21071226;Christmas Day (observed)
+21080102;New Year's Day (observed)
+21080116;Martin Luther King Jr. Day
+21080220;Presidents' Day
+21080330;Good Friday
+21080528;Memorial Day
+21080619;Juneteenth
+21080704;Independence Day
+21080903;Labor Day
+21081008;Columbus Day
+21081112;Veterans Day (observed)
+21081122;Thanksgiving Day
+21081225;Christmas Day
+21090101;New Year's Day
+21090121;Martin Luther King Jr. Day
+21090218;Presidents' Day
+21090419;Good Friday
+21090527;Memorial Day
+21090619;Juneteenth
+21090704;Independence Day
+21090902;Labor Day
+21091014;Columbus Day
+21091111;Veterans Day
+21091128;Thanksgiving Day
+21091225;Christmas Day
+21100101;New Year's Day
+21100120;Martin Luther King Jr. Day
+21100217;Presidents' Day
+21100404;Good Friday
+21100526;Memorial Day
+21100619;Juneteenth
+21100704;Independence Day
+21100901;Labor Day
+21101013;Columbus Day
+21101111;Veterans Day
+21101127;Thanksgiving Day
+21101225;Christmas Day
+21110101;New Year's Day
+21110119;Martin Luther King Jr. Day
+21110216;Presidents' Day
+21110327;Good Friday
+21110525;Memorial Day
+21110619;Juneteenth
+21110703;Independence Day (observed)
+21110907;Labor Day
+21111012;Columbus Day
+21111111;Veterans Day
+21111126;Thanksgiving Day
+21111225;Christmas Day
+21120101;New Year's Day
+21120118;Martin Luther King Jr. Day
+21120215;Presidents' Day
+21120415;Good Friday
+21120530;Memorial Day
+21120620;Juneteenth (observed)
+21120704;Independence Day
+21120905;Labor Day
+21121010;Columbus Day
+21121111;Veterans Day
+21121124;Thanksgiving Day
+21121226;Christmas Day (observed)
+21130102;New Year's Day (observed)
+21130116;Martin Luther King Jr. Day
+21130220;Presidents' Day
+21130331;Good Friday
+21130529;Memorial Day
+21130619;Juneteenth
+21130704;Independence Day
+21130904;Labor Day
+21131009;Columbus Day
+21131111;Veterans Day
+21131123;Thanksgiving Day
+21131225;Christmas Day
+21140101;New Year's Day
+21140115;Martin Luther King Jr. Day
+21140219;Presidents' Day
+21140420;Good Friday
+21140528;Memorial Day
+21140619;Juneteenth
+21140704;Independence Day
+21140903;Labor Day
+21141008;Columbus Day
+21141112;Veterans Day (observed)
+21141122;Thanksgiving Day
+21141225;Christmas Day
+21150101;New Year's Day
+21150121;Martin Luther King Jr. Day
+21150218;Presidents' Day
+21150412;Good Friday
+21150527;Memorial Day
+21150619;Juneteenth
+21150704;Independence Day
+21150902;Labor Day
+21151014;Columbus Day
+21151111;Veterans Day
+21151128;Thanksgiving Day
+21151225;Christmas Day
+21160101;New Year's Day
+21160120;Martin Luther King Jr. Day
+21160217;Presidents' Day
+21160327;Good Friday
+21160525;Memorial Day
+21160619;Juneteenth
+21160703;Independence Day (observed)
+21160907;Labor Day
+21161012;Columbus Day
+21161111;Veterans Day
+21161126;Thanksgiving Day
+21161225;Christmas Day
+21170101;New Year's Day
+21170118;Martin Luther King Jr. Day
+21170215;Presidents' Day
+21170416;Good Friday
+21170531;Memorial Day
+21170618;Juneteenth (observed)
+21170705;Independence Day (observed)
+21170906;Labor Day
+21171011;Columbus Day
+21171111;Veterans Day
+21171125;Thanksgiving Day
+21171224;Christmas Day (observed)
+21180101;New Year's Day
+21180117;Martin Luther King Jr. Day
+21180221;Presidents' Day
+21180408;Good Friday
+21180530;Memorial Day
+21180620;Juneteenth (observed)
+21180704;Independence Day
+21180905;Labor Day
+21181010;Columbus Day
+21181111;Veterans Day
+21181124;Thanksgiving Day
+21181226;Christmas Day (observed)
+21190102;New Year's Day (observed)
+21190116;Martin Luther King Jr. Day
+21190220;Presidents' Day
+21190324;Good Friday
+21190529;Memorial Day
+21190619;Juneteenth
+21190704;Independence Day
+21190904;Labor Day
+21191009;Columbus Day
+21191111;Veterans Day
+21191123;Thanksgiving Day
+21191225;Christmas Day
+21200101;New Year's Day
+21200115;Martin Luther King Jr. Day
+21200219;Presidents' Day
+21200412;Good Friday
+21200527;Memorial Day
+21200619;Juneteenth
+21200704;Independence Day
+21200902;Labor Day
+21201014;Columbus Day
+21201111;Veterans Day
+21201128;Thanksgiving Day
+21201225;Christmas Day
+21210101;New Year's Day
+21210120;Martin Luther King Jr. Day
+21210217;Presidents' Day
+21210404;Good Friday
+21210526;Memorial Day
+21210619;Juneteenth
+21210704;Independence Day
+21210901;Labor Day
+21211013;Columbus Day
+21211111;Veterans Day
+21211127;Thanksgiving Day
+21211225;Christmas Day
+21220101;New Year's Day
+21220119;Martin Luther King Jr. Day
+21220216;Presidents' Day
+21220327;Good Friday
+21220525;Memorial Day
+21220619;Juneteenth
+21220703;Independence Day (observed)
+21220907;Labor Day
+21221012;Columbus Day
+21221111;Veterans Day
+21221126;Thanksgiving Day
+21221225;Christmas Day
+21230101;New Year's Day
+21230118;Martin Luther King Jr. Day
+21230215;Presidents' Day
+21230409;Good Friday
+21230531;Memorial Day
+21230618;Juneteenth (observed)
+21230705;Independence Day (observed)
+21230906;Labor Day
+21231011;Columbus Day
+21231111;Veterans Day
+21231125;Thanksgiving Day
+21231224;Christmas Day (observed)
+21240101;New Year's Day
+21240117;Martin Luther King Jr. Day
+21240221;Presidents' Day
+21240331;Good Friday
+21240529;Memorial Day
+21240619;Juneteenth
+21240704;Independence Day
+21240904;Labor Day
+21241009;Columbus Day
+21241111;Veterans Day
+21241123;Thanksgiving Day
+21241225;Christmas Day
+21250101;New Year's Day
+21250115;Martin Luther King Jr. Day
+21250219;Presidents' Day
+21250420;Good Friday
+21250528;Memorial Day
+21250619;Juneteenth
+21250704;Independence Day
+21250903;Labor Day
+21251008;Columbus Day
+21251112;Veterans Day (observed)
+21251122;Thanksgiving Day
+21251225;Christmas Day
+21260101;New Year's Day
+21260121;Martin Luther King Jr. Day
+21260218;Presidents' Day
+21260412;Good Friday
+21260527;Memorial Day
+21260619;Juneteenth
+21260704;Independence Day
+21260902;Labor Day
+21261014;Columbus Day
+21261111;Veterans Day
+21261128;Thanksgiving Day
+21261225;Christmas Day

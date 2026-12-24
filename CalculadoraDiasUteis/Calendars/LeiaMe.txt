@@ -44,15 +44,32 @@ e escrever a descrição desejada. Descrições são opcionais.
 
 ## Calendários Fornecidos
 
-A aplicação é enviada com 4 calendários produzidos pela Elekto
+A aplicação é enviada com 9 calendários produzidos pela Elekto
 
 * 0010.calendar.br-BC.txt, correspondendo aos feriados do Banco Central do Brasil
 * 0020.calendar.br-SP.txt, correspondendo aos dias sem negociação da B3, a Bolsa de
 Valores de São Paulo. Desde 2022 a B3 funciona nos feriados municipais e
-estaduais de São Paulo (25 de janeiro e 9 de julho), e eles não constam do arquivo.
+estaduais de São Paulo (25 de janeiro e 9 de julho).
 * 0030.calendar.us-NYC.txt, correspondendo aos dias sem negociação da NYSE, a Bolsa de
 Valores de Nova Iorque, US
 * 0040.calendar.gb-LND.txt, correspondendo aos feriados bancários da City de Londres
+* 0050.calendar.ar-BA.txt, correspondendo aos dias sem expediente bancário na Argentina,
+segundo o Banco Central de la República Argentina
+* 0060.calendar.py-ASU.txt, correspondendo aos dias sem expediente bancário no Paraguai,
+segundo o Banco Central del Paraguay
+* 0070.calendar.uy-MVD.txt, correspondendo aos dias sem expediente bancário no Uruguai,
+segundo o Banco Central del Uruguay
+* 0080.calendar.us-NYC-Fed.txt, correspondendo aos dias em que o Fed de Nova Iorque não
+publica a taxa SOFR
+* 0090.calendar.us-ICE-Agr.txt, correspondendo aos dias sem negociação de cacau, café,
+algodão, suco de laranja e açúcar na ICE Futures U.S.
+
+Os calendários br-BC e us-NYC-Fed seguem regras estáveis e vão até 2126. Os demais
+dependem do que cada bolsa ou governo publica a cada ano, e por isso são curtos: vão
+até o que se conhece e, no máximo, mais um ano estimado pelas regras. A estimativa
+começa em 2027 (ar-BA, py-ASU e uy-MVD), 2028 (br-SP e us-ICE-Agr), 2029 (us-NYC) e
+2030 (gb-LND), e pode mudar. A aplicação não conta dias úteis além do último feriado
+do calendário.
 
 Nossos melhores esforços foram colocados para que esses dados estejam corretos, no 
 entanto você, que usa o sistema, é o responsável, e em hipótese alguma a Elekto

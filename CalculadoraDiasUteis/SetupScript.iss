@@ -10,7 +10,7 @@ AppName=Calculadora de Dias Úteis
 AppPublisher=Elekto Produtos Financeiros Ltda.
 AppPublisherURL=https://elekto.com.br
 AppCopyright=Copyright (C) 2021-2026 Elekto Produtos Financeiros Ltda.
-AppVersion=1.2.1.0
+AppVersion=1.2.2.0
 WizardStyle=modern
 LicenseFile=bin\Release\license.txt
 SetupIconFile=Assets\elekto_icon.ico
@@ -24,7 +24,7 @@ SolidCompression=yes
 ChangesAssociations=yes
 PrivilegesRequiredOverridesAllowed=dialog
 OutputDir=bin\Setups
-OutputBaseFilename=CalculadoraDiasUteis1210
+OutputBaseFilename=CalculadoraDiasUteis1220
 
 [Files]
 Source: "bin\Release\CalculadoraDiasUteis.exe"; DestDir: "{app}"
@@ -38,6 +38,11 @@ Source: "bin\Release\Calendars\0010.calendar.br-BC.txt"; DestDir: "{app}\Calenda
 Source: "bin\Release\Calendars\0020.calendar.br-SP.txt"; DestDir: "{app}\Calendars"
 Source: "bin\Release\Calendars\0030.calendar.us-NYC.txt"; DestDir: "{app}\Calendars"
 Source: "bin\Release\Calendars\0040.calendar.gb-LND.txt"; DestDir: "{app}\Calendars"
+Source: "bin\Release\Calendars\0050.calendar.ar-BA.txt"; DestDir: "{app}\Calendars"
+Source: "bin\Release\Calendars\0060.calendar.py-ASU.txt"; DestDir: "{app}\Calendars"
+Source: "bin\Release\Calendars\0070.calendar.uy-MVD.txt"; DestDir: "{app}\Calendars"
+Source: "bin\Release\Calendars\0080.calendar.us-NYC-Fed.txt"; DestDir: "{app}\Calendars"
+Source: "bin\Release\Calendars\0090.calendar.us-ICE-Agr.txt"; DestDir: "{app}\Calendars"
 Source: "bin\Release\Calendars\LeiaMe.txt"; DestDir: "{app}\Calendars"
 
 [Languages]

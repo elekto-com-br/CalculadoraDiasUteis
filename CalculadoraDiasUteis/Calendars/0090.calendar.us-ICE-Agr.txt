@@ -1,0 +1,40 @@
+﻿ICE - Agriculture
+20250101;New Year's Day
+20250120;Martin Luther King Jr. Day
+20250217;Presidents' Day
+20250418;Good Friday
+20250526;Memorial Day
+20250619;Juneteenth
+20250704;Independence Day
+20250901;Labor Day
+20251127;Thanksgiving Day
+20251225;Christmas Day
+20260101;New Year's Day
+20260119;Martin Luther King Jr. Day
+20260216;Presidents' Day
+20260403;Good Friday
+20260525;Memorial Day
+20260619;Juneteenth
+20260703;Independence Day (observed)
+20260907;Labor Day
+20261126;Thanksgiving Day
+20261225;Christmas Day
+20270101;New Year's Day
+20270118;Martin Luther King Jr. Day
+20270215;Presidents' Day
+20270326;Good Friday
+20270531;Memorial Day
+20270618;Juneteenth (observed)
+20270705;Independence Day (observed)
+20270906;Labor Day
+20271125;Thanksgiving Day
+20271224;Christmas Day (observed)
+20280117;Martin Luther King Jr. Day
+20280221;Presidents' Day
+20280414;Good Friday
+20280529;Memorial Day
+20280619;Juneteenth
+20280704;Independence Day
+20280904;Labor Day
+20281123;Thanksgiving Day
+20281225;Christmas Day
